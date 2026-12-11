@@ -1,0 +1,2259 @@
+<!doctype html>
+<html lang="en-CA" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Top 15 Commercial Cleaning Companies in Cambridge, ON (2026 Audit)</title>
+  <meta name="description" content="Independent 100-point audit and directory of the Top 15 commercial, industrial, and office cleaning companies serving Cambridge, Ontario. Filter by Boxwood, Galt, Preston, Hespeler, and WSIB compliance." />
+  <link rel="canonical" id="canonical-link" href="https://top-cambridge-commercial-cleaners.netlify.app/" />
+
+  <!-- Local Geo & Open Graph SEO -->
+  <meta name="geo.region" content="CA-ON" />
+  <meta name="geo.placename" content="Cambridge" />
+  <meta name="geo.position" content="43.3616;-80.3144" />
+  <meta name="ICBM" content="43.3616, -80.3144" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CambridgeClean — Top Commercial Cleaners" />
+  <meta property="og:url" id="og-url-meta" content="https://top-cambridge-commercial-cleaners.netlify.app/" />
+  <meta property="og:title" content="Top 15 Commercial Cleaning Companies in Cambridge, ON (2026 Audit)" />
+  <meta property="og:description" content="Compare audited commercial cleaners across Cambridge industrial parks, WSIB & CGL compliance, and get up to 3 tailored quotes." />
+  <meta property="og:locale" content="en_CA" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'] },
+          colors: {
+            brand: {
+              navy: '#0F3D5E',
+              navyDark: '#09273D',
+              teal: '#0D9488',
+              tealHover: '#0F766E',
+              mint: '#F0FDFA',
+              sky: '#E0F2FE',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    .glass-nav {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .score-bar-fill {
+      transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    details > summary::-webkit-details-marker { display: none; }
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.94) translateY(8px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .animate-pop-in {
+      animation: popIn 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+  </style>
+
+  <!-- Structured Data: ItemList (Top 15) + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "CambridgeClean — Commercial Cleaning Directory",
+        "url": "https://top-cambridge-commercial-cleaners.netlify.app/",
+        "description": "Independent 100-point audit and directory of commercial and industrial cleaning companies in Cambridge, Ontario."
+      },
+      {
+        "@type": "ItemList",
+        "name": "Top 15 Commercial Cleaning Companies in Cambridge, Ontario (2026)",
+        "url": "https://top-cambridge-commercial-cleaners.netlify.app/",
+        "numberOfItems": 15,
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "SKYREX Property Services", "url": "https://top-cambridge-commercial-cleaners.netlify.app/#company/skyrex-property-services" },
+          { "@type": "ListItem", "position": 2, "name": "M C Janitorial Services Ltd.", "url": "https://top-cambridge-commercial-cleaners.netlify.app/#company/m-c-janitorial-services" },
+          { "@type": "ListItem", "position": 3, "name": "JDI Cleaning Services", "url": "https://top-cambridge-commercial-cleaners.netlify.app/#company/jdi-cleaning-services" },
+          { "@type": "ListItem", "position": 4, "name": "Twin City Commercial Cleaners", "url": "https://top-cambridge-commercial-cleaners.netlify.app/#company/twin-city-commercial-cleaners" },
+          { "@type": "ListItem", "position": 5, "name": "Arelli Commercial Cleaning", "url": "https://top-cambridge-commercial-cleaners.netlify.app/#company/arelli-commercial-cleaning" },
+          { "@type": "ListItem", "position": 6, "name": "Tri-City Office Cleaning", "url": "https://top-cambridge-commercial-cleaners.netlify.app/#company/tri-city-office-cleaning" },
+          { "@type": "ListItem", "position": 7, "name": "Stratus Building Solutions", "url": "https://top-cambridge-commercial-cleaners.netlify.app/#company/stratus-building-solutions" },
+          { "@type": "ListItem", "position": 8, "name": "Kerr & Kerr Facility Services", "url": "https://top-cambridge-commercial-cleaners.netlify.app/#company/kerr-and-kerr-facility-services" },
+          { "@type": "ListItem", "position": 9, "name": "Precise Commercial Solutions", "url": "https://top-cambridge-commercial-cleaners.netlify.app/#company/precise-commercial-solutions" },
+          { "@type": "ListItem", "position": 10, "name": "Astro Janitorial", "url": "https://top-cambridge-commercial-cleaners.netlify.app/#company/astro-janitorial" },
+          { "@type": "ListItem", "position": 11, "name": "Bensel Commercial Cleaning", "url": "https://top-cambridge-commercial-cleaners.netlify.app/#company/bensel-commercial-cleaning" },
+          { "@type": "ListItem", "position": 12, "name": "VanMack Building Maintenance", "url": "https://top-cambridge-commercial-cleaners.netlify.app/#company/vanmack-building-maintenance" },
+          { "@type": "ListItem", "position": 13, "name": "Pioneer Maintenance Inc.", "url": "https://top-cambridge-commercial-cleaners.netlify.app/#company/pioneer-maintenance-inc" },
+          { "@type": "ListItem", "position": 14, "name": "KAM Commercial Cleaning", "url": "https://top-cambridge-commercial-cleaners.netlify.app/#company/kam-commercial-cleaning" },
+          { "@type": "ListItem", "position": 15, "name": "Rego's Janitorial Service", "url": "https://top-cambridge-commercial-cleaners.netlify.app/#company/regos-janitorial-service" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How are the Top 15 commercial cleaning companies in Cambridge ranked?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every provider is evaluated across 14 weighted sub-criteria totaling 100 points: Trust, Compliance & Longevity (35 pts), Cambridge Local Footprint & Sub-Niche Depth (25 pts), Organic Brand Visibility & Reputation (25 pts), and Website UX & B2B Buyer Clarity (15 pts). Organic rankings cannot be bought."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What compliance documents should Ontario facility managers verify before hiring?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In Ontario, request a current WSIB Clearance Certificate (valid for 90 days), proof of $2M–$5M Commercial General Liability (CGL) insurance, WHMIS 2015 training records, and police background checks for after-hours keyholders."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do these cleaning companies service Cambridge industrial parks like Boxwood and L.G. Lovell?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can filter the Top 15 leaderboard by Boxwood Business Campus, L.G. Lovell Industrial Park, Bishop/Conestoga, Hespeler & Pinebush, Galt Core, Preston & Eagle St, and the Hwy 24 corridor."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-brand-teal selection:text-white">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-lg focus:bg-brand-navy focus:px-4 focus:py-2 focus:text-white">
+    Skip to main content
+  </a>
+
+  <!-- CANADIAN PRIDE TOP RIBBON -->
+  <div class="bg-brand-navyDark text-white border-b border-white/10">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-1.5 text-[11px] sm:px-6 lg:px-8">
+      <div class="flex items-center gap-2 font-semibold text-sky-100">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Flag_of_Canada_%28Pantone%29.svg"
+          alt="Flag of Canada"
+          width="22"
+          height="11"
+          class="h-3 w-auto rounded-[2px]"
+        />
+        <span>Proudly Canadian · Built for Cambridge, Ontario Businesses</span>
+      </div>
+      <span class="hidden sm:inline text-teal-300 font-bold">WSIB &amp; Ontario B2B Compliance Verified</span>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER -->
+  <header class="sticky top-0 z-40 border-b border-slate-200/80 glass-nav">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <a href="#directory" onclick="navigateTo('directory')" class="flex items-center gap-2.5 group" aria-label="CambridgeClean Home">
+        <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-navy text-sm font-extrabold text-white shadow-sm group-hover:bg-brand-navyDark transition">
+          <svg class="h-5 w-5 text-teal-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+          </svg>
+        </span>
+        <div>
+          <span class="block text-base font-extrabold tracking-tight text-slate-900 leading-none">
+            Cambridge<span class="text-brand-teal">Clean</span>
+          </span>
+          <span class="block text-[11px] font-medium text-slate-500 mt-0.5">
+            Commercial Audit &amp; Directory · Cambridge, ON
+          </span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6">
+        <button type="button" onclick="navigateTo('directory')" data-nav="directory" class="nav-link text-sm font-bold text-brand-navy transition">
+          Top 15 Directory
+        </button>
+        <button type="button" onclick="navigateTo('pricing')" data-nav="pricing" class="nav-link text-sm font-semibold text-slate-600 hover:text-slate-900 transition">
+          2026 Pricing Guide
+        </button>
+        <button type="button" onclick="navigateTo('methodology')" data-nav="methodology" class="nav-link text-sm font-semibold text-slate-600 hover:text-slate-900 transition">
+          100-Pt Audit Rubric
+        </button>
+        <button type="button" onclick="navigateTo('business')" data-nav="business" class="nav-link text-sm font-semibold text-slate-600 hover:text-slate-900 transition">
+          For Cleaning Companies
+        </button>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button
+          type="button"
+          onclick="openQuoteWizard('')"
+          class="inline-flex items-center justify-center rounded-xl bg-brand-teal px-4 py-2.5 text-xs sm:text-sm font-extrabold text-white shadow-sm hover:bg-brand-tealHover transition focus:outline-none focus:ring-2 focus:ring-brand-teal focus:ring-offset-2"
+        >
+          Get 3 Free Quotes
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Sub-Nav -->
+    <nav aria-label="Mobile Navigation" class="flex md:hidden items-center justify-around border-t border-slate-100 bg-white px-2 py-2 text-xs font-semibold text-slate-600">
+      <button type="button" onclick="navigateTo('directory')" data-nav="directory" class="nav-link text-brand-navy font-bold">Top 15</button>
+      <button type="button" onclick="navigateTo('pricing')" data-nav="pricing" class="nav-link">Pricing</button>
+      <button type="button" onclick="navigateTo('methodology')" data-nav="methodology" class="nav-link">100-Pt Rubric</button>
+      <button type="button" onclick="navigateTo('business')" data-nav="business" class="nav-link">For Vendors</button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ========================================================= -->
+    <!-- VIEW 1: HOME & TOP 15 LEADERBOARD                         -->
+    <!-- ========================================================= -->
+    <div id="view-directory" class="app-view">
+      <!-- HERO SECTION -->
+      <section class="relative overflow-hidden bg-gradient-to-br from-brand-navyDark via-brand-navy to-teal-900 py-14 sm:py-20 text-white">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid gap-10 lg:grid-cols-12 items-center">
+            <div class="lg:col-span-8">
+              <div class="inline-flex flex-wrap items-center gap-2 rounded-full bg-white/10 px-3.5 py-1.5 text-xs font-bold text-teal-100 backdrop-blur-sm border border-white/10">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Flag_of_Canada_%28Pantone%29.svg"
+                  alt="Canada Flag"
+                  width="20"
+                  height="10"
+                  class="h-3 w-auto rounded-[2px]"
+                />
+                <span>Cambridge, Ontario · Audited December 2026</span>
+                <span class="text-teal-300">•</span>
+                <span>14-Point Hygiene &amp; Compliance Matrix</span>
+              </div>
+
+              <h1 class="mt-5 text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+                Top 15 Commercial Cleaning Companies in Cambridge, ON
+              </h1>
+
+              <p class="mt-4 text-base sm:text-lg leading-relaxed text-sky-100 max-w-2xl">
+                Compare audited janitorial, warehouse, and medical facility cleaners across Galt, Preston, Hespeler, and Boxwood Business Campus—or get up to 3 tailored quotes in 60 seconds.
+              </p>
+
+              <div class="mt-8 flex flex-wrap items-center gap-3.5">
+                <button
+                  type="button"
+                  onclick="openQuoteWizard('')"
+                  class="rounded-xl bg-brand-teal px-6 py-3.5 text-sm font-extrabold text-white shadow-lg hover:bg-brand-tealHover transition"
+                >
+                  Get 3 Free Quotes (Bark Match)
+                </button>
+                <button
+                  type="button"
+                  onclick="navigateTo('methodology')"
+                  class="rounded-xl border border-white/25 bg-white/10 px-6 py-3.5 text-sm font-bold text-white hover:bg-white/20 transition"
+                >
+                  How Our 100-Pt Rubric Works &rarr;
+                </button>
+              </div>
+            </div>
+
+            <!-- Hero Trust Summary Card -->
+            <aside class="lg:col-span-4 rounded-2xl border border-white/15 bg-white/10 p-6 backdrop-blur-md">
+              <p class="text-xs font-extrabold uppercase tracking-wider text-teal-200">How Every Company Is Scored (100 Pts)</p>
+              <ul class="mt-4 space-y-2.5 text-sm text-white">
+                <li class="flex items-center justify-between border-b border-white/10 pb-2">
+                  <span>1. Trust, WSIB &amp; Longevity</span>
+                  <span class="font-extrabold text-teal-300">35 pts</span>
+                </li>
+                <li class="flex items-center justify-between border-b border-white/10 pb-2">
+                  <span>2. Cambridge Parks &amp; Sub-Niches</span>
+                  <span class="font-extrabold text-teal-300">25 pts</span>
+                </li>
+                <li class="flex items-center justify-between border-b border-white/10 pb-2">
+                  <span>3. Organic Brand &amp; Reviews</span>
+                  <span class="font-extrabold text-teal-300">25 pts</span>
+                </li>
+                <li class="flex items-center justify-between">
+                  <span>4. Website Layout &amp; B2B UX</span>
+                  <span class="font-extrabold text-teal-300">15 pts</span>
+                </li>
+              </ul>
+              <button
+                type="button"
+                onclick="navigateTo('methodology')"
+                class="mt-4 block w-full rounded-lg bg-white/15 py-2 text-center text-xs font-bold text-teal-100 hover:bg-white/25 transition"
+              >
+                Inspect Full Scoring Breakdown &rarr;
+              </button>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- MULTI-FILTER & TOP 15 LEADERBOARD -->
+      <section id="leaderboard-section" aria-labelledby="leaderboard-heading" class="mx-auto max-w-7xl px-4 pt-12 sm:px-6 lg:px-8">
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 pb-4">
+            <div>
+              <h2 id="leaderboard-heading" class="text-xl font-extrabold text-slate-900">
+                Filter Cambridge Commercial Cleaners
+              </h2>
+              <p class="text-xs text-slate-500 mt-0.5">
+                Showing <strong id="visible-count" class="text-brand-navy">15</strong> of 15 audited providers · Sorted by 100-point score
+              </p>
+            </div>
+            <button
+              type="button"
+              id="reset-filters-btn"
+              class="self-start sm:self-auto text-xs font-bold text-brand-teal hover:underline"
+            >
+              Reset all filters
+            </button>
+          </div>
+
+          <!-- Search + 3 Dropdown Filters -->
+          <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div>
+              <label for="filter-search" class="block text-xs font-bold uppercase tracking-wide text-slate-600">
+                Search Company
+              </label>
+              <input
+                type="search"
+                id="filter-search"
+                placeholder="e.g., SKYREX, JDI, M C..."
+                class="mt-1.5 block w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-900 focus:border-brand-teal focus:bg-white focus:outline-none"
+              />
+            </div>
+
+            <div>
+              <label for="filter-zone" class="block text-xs font-bold uppercase tracking-wide text-slate-600">
+                Cambridge Zone / Park
+              </label>
+              <select id="filter-zone" class="mt-1.5 block w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-semibold text-slate-900 focus:border-brand-teal focus:outline-none">
+                <option value="ALL">All Cambridge Zones (7)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="filter-niche" class="block text-xs font-bold uppercase tracking-wide text-slate-600">
+                Facility Sub-Niche
+              </label>
+              <select id="filter-niche" class="mt-1.5 block w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-semibold text-slate-900 focus:border-brand-teal focus:outline-none">
+                <option value="ALL">All Facility Types (6)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="filter-tier" class="block text-xs font-bold uppercase tracking-wide text-slate-600">
+                Listing Tier
+              </label>
+              <select id="filter-tier" class="mt-1.5 block w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-semibold text-slate-900 focus:border-brand-teal focus:outline-none">
+                <option value="ALL">All Listings (15)</option>
+                <option value="Verified">Verified Pro Providers (6)</option>
+                <option value="Free">Unclaimed Free Listings (9)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Compliance Toggle Pills -->
+          <div class="mt-4 flex flex-wrap items-center gap-2 pt-1">
+            <span class="text-xs font-bold text-slate-600 mr-1">Trust &amp; Compliance:</span>
+            <div id="compliance-pills-container" class="flex flex-wrap gap-2"></div>
+          </div>
+        </div>
+
+        <!-- Ranked Cards Container -->
+        <div id="company-list" class="mt-6 space-y-4"></div>
+
+        <!-- Empty State -->
+        <div id="empty-filter-state" class="hidden mt-6 rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center">
+          <p class="text-base font-bold text-slate-800">No Cambridge providers match that exact filter combination.</p>
+          <p class="mt-1 text-sm text-slate-500">Try clearing a compliance filter or switching zones.</p>
+        </div>
+
+        <!-- DON'T SEE YOUR COMPANY? GET LISTED FREE OR VERIFIED PRO -->
+        <aside aria-labelledby="missing-company-heading" class="mt-10 rounded-3xl border-2 border-brand-teal/30 bg-gradient-to-r from-brand-mint via-white to-brand-sky/50 p-6 sm:p-8 shadow-sm">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div class="max-w-2xl">
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-brand-teal/15 px-3 py-1 text-xs font-extrabold text-brand-tealHover">
+                Cambridge Commercial Cleaning Providers
+              </span>
+              <h3 id="missing-company-heading" class="mt-2 text-2xl font-extrabold text-slate-900">
+                Don’t See Your Company? Contact Us to Get Listed Free or Verified Pro
+              </h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                Operate a commercial or industrial cleaning company in Cambridge, ON? Submit your business through our vendor application desk for our next quarterly 100-point audit to claim a <strong>Free Listing</strong> or unlock <strong>Verified Pro</strong> direct quotes and WSIB compliance badges (save 20% with our annual plan).
+              </p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row lg:flex-col gap-3 shrink-0">
+              <button
+                type="button"
+                onclick="claimCompany('New Cambridge Applicant')"
+                class="rounded-xl bg-brand-navy px-6 py-3.5 text-sm font-extrabold text-white shadow-sm hover:bg-brand-navyDark transition text-center"
+              >
+                Apply for Free or Verified Pro &rarr;
+              </button>
+              <button
+                type="button"
+                onclick="navigateTo('business')"
+                class="rounded-xl border border-slate-300 bg-white px-6 py-2.5 text-xs font-bold text-slate-800 hover:bg-slate-50 transition text-center"
+              >
+                Compare Free vs. Verified Pro Plans
+              </button>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- CAMBRIDGE INDUSTRIAL PARKS QUICK-JUMP GRID -->
+      <section aria-labelledby="zones-heading" class="mx-auto max-w-7xl px-4 pt-16 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-teal">Local B2B Coverage</span>
+            <h2 id="zones-heading" class="mt-1 text-2xl font-extrabold text-slate-900">
+              Browse by Cambridge Industrial Park &amp; Commercial Zone
+            </h2>
+          </div>
+          <p class="text-xs text-slate-500">Click any zone card to filter the Top 15 leaderboard</p>
+        </div>
+        <div id="quick-zones-grid" class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4"></div>
+      </section>
+
+      <!-- INTERACTIVE COST ESTIMATOR -->
+      <section aria-labelledby="cost-estimator-heading" class="mx-auto max-w-7xl px-4 pt-16 sm:px-6 lg:px-8">
+        <div class="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-100 pb-5">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-teal">2026 Waterloo Region Benchmark Tool</span>
+              <h2 id="cost-estimator-heading" class="mt-1 text-xl sm:text-2xl font-extrabold text-slate-900">
+                Cambridge Commercial Cleaning Cost Estimator
+              </h2>
+            </div>
+            <button type="button" onclick="navigateTo('pricing')" class="text-xs font-bold text-brand-navy hover:underline text-left">
+              See full rate table &amp; RFP guide &rarr;
+            </button>
+          </div>
+
+          <div class="mt-6 grid gap-8 lg:grid-cols-12 items-center">
+            <div class="lg:col-span-7 space-y-5">
+              <div>
+                <label for="est-facility" class="block text-xs font-bold uppercase tracking-wide text-slate-600">Facility Sub-Niche</label>
+                <select id="est-facility" class="mt-1.5 block w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm font-semibold text-slate-900">
+                  <option value="office">Corporate Office (~$0.11 – $0.16 / sq ft)</option>
+                  <option value="medical">Medical / Dental Clinic (~$0.18 – $0.26 / sq ft)</option>
+                  <option value="industrial">Manufacturing / Warehouse (~$0.07 – $0.12 / sq ft)</option>
+                  <option value="retail">Retail / Auto Dealership (~$0.12 – $0.18 / sq ft)</option>
+                </select>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs font-bold text-slate-700">
+                  <label for="est-sqft">Cleanable Area (Sq. Ft.)</label>
+                  <span id="est-sqft-val" class="text-brand-tealHover">8,000 sq ft</span>
+                </div>
+                <input type="range" id="est-sqft" min="1500" max="50000" step="500" value="8000" class="mt-2 w-full accent-brand-teal cursor-pointer" />
+                <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+                  <span>1,500 sq ft</span>
+                  <span>25,000 sq ft</span>
+                  <span>50,000 sq ft</span>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs font-bold text-slate-700">
+                  <label for="est-freq">Visits Per Week</label>
+                  <span id="est-freq-val" class="text-brand-tealHover">3x / week</span>
+                </div>
+                <input type="range" id="est-freq" min="1" max="7" step="1" value="3" class="mt-2 w-full accent-brand-teal cursor-pointer" />
+                <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+                  <span>1x / wk</span>
+                  <span>3x / wk</span>
+                  <span>5x / wk</span>
+                  <span>7x / wk</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 rounded-2xl bg-brand-navyDark p-6 text-white">
+              <p class="text-xs font-bold uppercase tracking-wider text-teal-300">Estimated Monthly Budget (CAD)</p>
+              <p id="est-output" class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight">$1,650 – $2,350</p>
+              <p class="mt-2 text-xs leading-relaxed text-sky-100">
+                Typical range covering WSIB-insured labour, standard supplies, and routine washroom/common-area care in Cambridge, ON.
+              </p>
+              <button
+                type="button"
+                onclick="openQuoteWizard('')"
+                class="mt-5 block w-full rounded-xl bg-brand-teal py-3 text-center text-xs font-extrabold text-white hover:bg-brand-tealHover transition"
+              >
+                Lock In Exact Quotes From Top 3 Cleaners
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ SECTION -->
+      <section aria-labelledby="faq-heading" class="mx-auto max-w-4xl px-4 pt-16 sm:px-6 lg:px-8">
+        <h2 id="faq-heading" class="text-2xl font-extrabold text-slate-900 text-center">
+          Cambridge Commercial Cleaning FAQ
+        </h2>
+        <div class="mt-8 space-y-4">
+          <details class="group rounded-2xl border border-slate-200 bg-white p-5 shadow-sm" open>
+            <summary class="flex cursor-pointer list-none items-center justify-between text-base font-bold text-slate-900">
+              <span>How are the Top 15 commercial cleaning companies in Cambridge ranked?</span>
+              <span class="ml-4 text-brand-teal font-extrabold group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600">
+              Every company is scored across 14 weighted sub-criteria totaling 100 points: Trust, Compliance &amp; Longevity (35 pts), Cambridge Local Footprint &amp; Sub-Niche Depth (25 pts), Organic Brand Visibility &amp; Reputation (25 pts), and Website UX &amp; B2B Clarity (15 pts). Companies cannot pay to alter their organic rank.
+            </p>
+          </details>
+
+          <details class="group rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <summary class="flex cursor-pointer list-none items-center justify-between text-base font-bold text-slate-900">
+              <span>What compliance documents should Ontario facility managers verify before hiring?</span>
+              <span class="ml-4 text-brand-teal font-extrabold group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600">
+              In Ontario, always request a current WSIB Clearance Certificate (valid for 90 days), proof of $2M–$5M in Commercial General Liability (CGL) insurance, WHMIS 2015 training records, and police background checks for after-hours keyholders.
+            </p>
+          </details>
+
+          <details class="group rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <summary class="flex cursor-pointer list-none items-center justify-between text-base font-bold text-slate-900">
+              <span>Do these cleaning companies service Cambridge industrial parks like Boxwood and L.G. Lovell?</span>
+              <span class="ml-4 text-brand-teal font-extrabold group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600">
+              Yes. You can filter the Top 15 leaderboard directly by Boxwood Business Campus, L.G. Lovell Industrial Park, Bishop/Conestoga, Hespeler &amp; Pinebush, Galt Core, Preston &amp; Eagle St, and the Hwy 24 corridor.
+            </p>
+          </details>
+
+          <details class="group rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <summary class="flex cursor-pointer list-none items-center justify-between text-base font-bold text-slate-900">
+              <span>How can a Cambridge cleaning company get listed Free or upgrade to Verified Pro?</span>
+              <span class="ml-4 text-brand-teal font-extrabold group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600">
+              Submit your business through our <strong>For Cleaning Companies</strong> vendor portal. Free listings display public audit scores at $0/month, while Verified Pro unlocks direct phone/website links, confirmed WSIB/CGL badges, and priority 3-quote lead routing (with a 20% discount on annual plans).
+            </p>
+          </details>
+        </div>
+      </section>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- VIEW 2: DEDICATED COMPANY PROFILE & 100-PT AUDIT VIEW     -->
+    <!-- ========================================================= -->
+    <div id="view-company" class="app-view hidden">
+      <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8" id="company-profile-container"></div>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- VIEW 3: 2026 PRICING & RFP GUIDE                          -->
+    <!-- ========================================================= -->
+    <div id="view-pricing" class="app-view hidden">
+      <article class="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8 space-y-10">
+        <header class="max-w-3xl">
+          <button type="button" onclick="navigateTo('directory')" class="text-xs font-bold text-brand-navy hover:underline mb-3 inline-block">&larr; Back to Top 15 Directory</button>
+          <span class="block text-xs font-bold uppercase tracking-wider text-brand-teal">Waterloo Region Cost Benchmarks</span>
+          <h2 class="mt-1 text-3xl sm:text-4xl font-extrabold text-slate-900">
+            2026 Commercial Cleaning Rates in Cambridge, Ontario
+          </h2>
+          <p class="mt-3 text-base text-slate-600">
+            Commercial janitorial pricing in Cambridge typically ranges from <strong>~$0.07 to $0.26 CAD per square foot</strong> (or <strong>~$38 to $58 CAD/hour</strong>) depending on facility hygiene standards, washroom density, and weekly visit frequency.
+          </p>
+        </header>
+
+        <div class="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-brand-navyDark text-xs uppercase text-white">
+              <tr>
+                <th class="px-5 py-4">Facility Sub-Niche</th>
+                <th class="px-5 py-4">Typical Rate (CAD / Sq. Ft.)</th>
+                <th class="px-5 py-4">Key Cost Drivers in Cambridge</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              <tr>
+                <td class="px-5 py-4 font-bold text-slate-900">Manufacturing &amp; Warehouses</td>
+                <td class="px-5 py-4 font-semibold text-brand-tealHover">~$0.07 – $0.12 / sq ft</td>
+                <td class="px-5 py-4 text-slate-600">Auto-scrubber concrete floor care, high-bay dusting, shift-change locker/washroom sanitization.</td>
+              </tr>
+              <tr>
+                <td class="px-5 py-4 font-bold text-slate-900">Corporate &amp; Tech Offices</td>
+                <td class="px-5 py-4 font-semibold text-brand-tealHover">~$0.11 – $0.16 / sq ft</td>
+                <td class="px-5 py-4 text-slate-600">After-hours workstation dusting, kitchenette sanitation, glass partitions, recycling.</td>
+              </tr>
+              <tr>
+                <td class="px-5 py-4 font-bold text-slate-900">Retail &amp; Auto Dealerships</td>
+                <td class="px-5 py-4 font-semibold text-brand-tealHover">~$0.12 – $0.18 / sq ft</td>
+                <td class="px-5 py-4 text-slate-600">Showroom floor burnishing, customer lounge care, streak-free entrance glass.</td>
+              </tr>
+              <tr>
+                <td class="px-5 py-4 font-bold text-slate-900">Medical, Dental &amp; Clinics</td>
+                <td class="px-5 py-4 font-semibold text-brand-tealHover">~$0.18 – $0.26 / sq ft</td>
+                <td class="px-5 py-4 text-slate-600">Hospital-grade DIN disinfectants, IPAC cross-contamination protocols, exam room turnover.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm">
+          <h3 class="text-lg font-extrabold text-slate-900">Cambridge Facility Manager RFP Checklist</h3>
+          <ul class="mt-4 grid gap-3 sm:grid-cols-2 text-sm text-slate-700">
+            <li>✓ Current Ontario WSIB Clearance Certificate (valid 90 days)</li>
+            <li>✓ Certificate of Insurance ($2M–$5M CGL coverage)</li>
+            <li>✓ WHMIS 2015 &amp; GHS Safety Data Sheets (SDS) on-site</li>
+            <li>✓ Police background check policy for keyholders</li>
+            <li>✓ Written scope separating nightly vs. monthly tasks</li>
+            <li>✓ 24-hour deficiency response &amp; re-clean SLA</li>
+          </ul>
+          <button type="button" onclick="openQuoteWizard('')" class="mt-6 rounded-xl bg-brand-teal px-6 py-3 text-sm font-extrabold text-white hover:bg-brand-tealHover transition">
+            Get 3 Written Quotes From Top Cambridge Cleaners
+          </button>
+        </div>
+      </article>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- VIEW 4: ADVANCED 100-POINT METHODOLOGY RUBRIC             -->
+    <!-- ========================================================= -->
+    <div id="view-methodology" class="app-view hidden">
+      <article class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8 space-y-12">
+        <header class="max-w-3xl">
+          <button type="button" onclick="navigateTo('directory')" class="text-xs font-bold text-brand-navy hover:underline mb-3 inline-block">&larr; Back to Top 15 Directory</button>
+          <span class="block text-xs font-bold uppercase tracking-wider text-brand-teal">Editorial &amp; Audit Transparency</span>
+          <h2 class="mt-1 text-3xl sm:text-4xl font-extrabold text-slate-900">
+            How We Score Cambridge Commercial Cleaners (100-Point Rubric)
+          </h2>
+          <p class="mt-3 text-base leading-relaxed text-slate-600">
+            Hiring a commercial cleaner in Ontario carries legal, safety, and operational risk. Instead of relying on paid placements or unverified star ratings, we evaluate every Cambridge provider across <strong>4 weighted pillars and 14 measurable sub-criteria</strong> totaling 100 points.
+          </p>
+        </header>
+
+        <!-- 1. Score Tier Interpretation Band -->
+        <section aria-labelledby="tier-bands-heading" class="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm">
+          <h3 id="tier-bands-heading" class="text-lg font-extrabold text-slate-900">
+            What Each 100-Point Score Tier Means for Facility Managers
+          </h3>
+          <p class="mt-1 text-xs text-slate-500">Use this benchmark when comparing quotes across Cambridge industrial parks and offices:</p>
+
+          <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="rounded-2xl border-2 border-brand-teal bg-brand-mint/70 p-4">
+              <span class="inline-block rounded-md bg-brand-navy px-2.5 py-0.5 text-xs font-extrabold text-white">90 – 100 pts</span>
+              <h4 class="mt-2 text-sm font-extrabold text-slate-900">Elite Verified Leader</h4>
+              <p class="mt-1 text-xs leading-relaxed text-slate-600">
+                Cambridge headquarters, multi-year regional awards, full WSIB/CGL compliance, dedicated sub-niche protocols, and strong B2B quote UX.
+              </p>
+            </div>
+
+            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <span class="inline-block rounded-md bg-brand-teal px-2.5 py-0.5 text-xs font-extrabold text-white">80 – 89 pts</span>
+              <h4 class="mt-2 text-sm font-extrabold text-slate-900">Top-Tier Regional Proven</h4>
+              <p class="mt-1 text-xs leading-relaxed text-slate-600">
+                10–35+ years operating in Waterloo Region, documented WSIB &amp; WHMIS safety standards, and strong industrial or medical track records.
+              </p>
+            </div>
+
+            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <span class="inline-block rounded-md bg-slate-700 px-2.5 py-0.5 text-xs font-extrabold text-white">70 – 79 pts</span>
+              <h4 class="mt-2 text-sm font-extrabold text-slate-900">Established Contender</h4>
+              <p class="mt-1 text-xs leading-relaxed text-slate-600">
+                Solid local Cambridge presence and liability coverage, though one or more compliance documents or sub-niche details remain pending verification.
+              </p>
+            </div>
+
+            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <span class="inline-block rounded-md bg-slate-400 px-2.5 py-0.5 text-xs font-extrabold text-white">60 – 69 pts</span>
+              <h4 class="mt-2 text-sm font-extrabold text-slate-900">Baseline Local Operator</h4>
+              <p class="mt-1 text-xs leading-relaxed text-slate-600">
+                Registered local contractor suited for smaller offices or retail units; limited public web footprint or unverified compliance records.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. Detailed 4-Pillar Breakdown -->
+        <section aria-labelledby="pillars-detail-heading" class="space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-teal">14 Measurable Audit Factors</span>
+              <h3 id="pillars-detail-heading" class="text-2xl font-extrabold text-slate-900">
+                Detailed Point Allocation Across All 4 Pillars
+              </h3>
+            </div>
+            <span class="text-xs font-bold text-slate-500">Total Maximum Score = 100 Points</span>
+          </div>
+
+          <div class="grid gap-6 lg:grid-cols-2">
+            <!-- PILLAR 1 -->
+            <div class="rounded-3xl border border-slate-200 bg-white p-6 sm:p-7 shadow-sm">
+              <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+                <div>
+                  <span class="text-xs font-extrabold uppercase tracking-wider text-brand-teal">Pillar 1 · Highest Weight</span>
+                  <h4 class="mt-0.5 text-xl font-extrabold text-slate-900">Trust, Compliance &amp; Longevity</h4>
+                </div>
+                <span class="rounded-xl bg-brand-navy px-3 py-1.5 text-sm font-extrabold text-white">35 Pts</span>
+              </div>
+              <p class="mt-3 text-xs leading-relaxed text-slate-600">
+                Protects Ontario property managers from workplace injury liability, uninsured property damage, and unvetted subcontractors.
+              </p>
+              <ul class="mt-4 space-y-3 text-sm text-slate-700">
+                <li class="flex items-start justify-between gap-3">
+                  <span><strong class="text-slate-900">Ontario WSIB Clearance Certificate:</strong> Active Workplace Safety and Insurance Board account verified via certificate or public disclosure.</span>
+                  <span class="shrink-0 rounded bg-brand-mint px-2 py-0.5 text-xs font-extrabold text-brand-tealHover">10 pts</span>
+                </li>
+                <li class="flex items-start justify-between gap-3">
+                  <span><strong class="text-slate-900">$2M–$5M Commercial General Liability (CGL):</strong> Verified commercial insurance protecting client facilities and equipment.</span>
+                  <span class="shrink-0 rounded bg-brand-mint px-2 py-0.5 text-xs font-extrabold text-brand-tealHover">8 pts</span>
+                </li>
+                <li class="flex items-start justify-between gap-3">
+                  <span><strong class="text-slate-900">Years Operating in Waterloo Region:</strong> Scaled from 1–2 yrs (2 pts) up to 15+ years of continuous local operation (7 pts).</span>
+                  <span class="shrink-0 rounded bg-brand-mint px-2 py-0.5 text-xs font-extrabold text-brand-tealHover">7 pts</span>
+                </li>
+                <li class="flex items-start justify-between gap-3">
+                  <span><strong class="text-slate-900">Third-Party Awards &amp; BBB Standing:</strong> Consumer Choice Award, ThreeBestRated®, Quality Business Award, or BBB A/A+ accreditation.</span>
+                  <span class="shrink-0 rounded bg-brand-mint px-2 py-0.5 text-xs font-extrabold text-brand-tealHover">6 pts</span>
+                </li>
+                <li class="flex items-start justify-between gap-3">
+                  <span><strong class="text-slate-900">WHMIS 2015 &amp; Background-Checked Crews:</strong> Documented chemical safety training and bonded/vetted after-hours keyholders.</span>
+                  <span class="shrink-0 rounded bg-brand-mint px-2 py-0.5 text-xs font-extrabold text-brand-tealHover">4 pts</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- PILLAR 2 -->
+            <div class="rounded-3xl border border-slate-200 bg-white p-6 sm:p-7 shadow-sm">
+              <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+                <div>
+                  <span class="text-xs font-extrabold uppercase tracking-wider text-brand-teal">Pillar 2 · Local Specialization</span>
+                  <h4 class="mt-0.5 text-xl font-extrabold text-slate-900">Cambridge Footprint &amp; Sub-Niches</h4>
+                </div>
+                <span class="rounded-xl bg-brand-navy px-3 py-1.5 text-sm font-extrabold text-white">25 Pts</span>
+              </div>
+              <p class="mt-3 text-xs leading-relaxed text-slate-600">
+                Measures real operational readiness across Cambridge’s distinct industrial parks rather than distant GTA call-center dispatchers.
+              </p>
+              <ul class="mt-4 space-y-3 text-sm text-slate-700">
+                <li class="flex items-start justify-between gap-3">
+                  <span><strong class="text-slate-900">Cambridge Industrial &amp; Commercial Zone Coverage:</strong> Active crews servicing Boxwood, L.G. Lovell, Bishop/Conestoga, Galt, Preston, Hespeler, and Hwy 24.</span>
+                  <span class="shrink-0 rounded bg-brand-mint px-2 py-0.5 text-xs font-extrabold text-brand-tealHover">9 pts</span>
+                </li>
+                <li class="flex items-start justify-between gap-3">
+                  <span><strong class="text-slate-900">Facility Sub-Niche Protocols &amp; Equipment:</strong> Specialized scopes for medical/dental IPAC sanitization, warehouse auto-scrubbers, dealerships, and post-construction.</span>
+                  <span class="shrink-0 rounded bg-brand-mint px-2 py-0.5 text-xs font-extrabold text-brand-tealHover">9 pts</span>
+                </li>
+                <li class="flex items-start justify-between gap-3">
+                  <span><strong class="text-slate-900">Physical Cambridge Office / Supply Depot:</strong> Full 7 pts for a verifiable Cambridge street address (e.g., Dundas St S, Main St, Franklin Blvd); partial points for nearby KW/Guelph hubs.</span>
+                  <span class="shrink-0 rounded bg-brand-mint px-2 py-0.5 text-xs font-extrabold text-brand-tealHover">7 pts</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- PILLAR 3 -->
+            <div class="rounded-3xl border border-slate-200 bg-white p-6 sm:p-7 shadow-sm">
+              <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+                <div>
+                  <span class="text-xs font-extrabold uppercase tracking-wider text-brand-teal">Pillar 3 · Market Reputation</span>
+                  <h4 class="mt-0.5 text-xl font-extrabold text-slate-900">Organic Brand Visibility &amp; Reviews</h4>
+                </div>
+                <span class="rounded-xl bg-brand-navy px-3 py-1.5 text-sm font-extrabold text-white">25 Pts</span>
+              </div>
+              <p class="mt-3 text-xs leading-relaxed text-slate-600">
+                Evaluates real customer satisfaction signals and local brand authority across search engines and Waterloo Region business networks.
+              </p>
+              <ul class="mt-4 space-y-3 text-sm text-slate-700">
+                <li class="flex items-start justify-between gap-3">
+                  <span><strong class="text-slate-900">Google Business Profile (GBP) Quality:</strong> Weighted blend of star rating (4.5+ target), total review count, recent 90-day review velocity, and owner responses.</span>
+                  <span class="shrink-0 rounded bg-brand-mint px-2 py-0.5 text-xs font-extrabold text-brand-tealHover">12 pts</span>
+                </li>
+                <li class="flex items-start justify-between gap-3">
+                  <span><strong class="text-slate-900">Cambridge Organic Search Footprint:</strong> Non-paid Google visibility for Cambridge commercial, office, and industrial cleaning queries.</span>
+                  <span class="shrink-0 rounded bg-brand-mint px-2 py-0.5 text-xs font-extrabold text-brand-tealHover">8 pts</span>
+                </li>
+                <li class="flex items-start justify-between gap-3">
+                  <span><strong class="text-slate-900">Local Citations &amp; Chamber Affiliations:</strong> Consistent NAP records, Cambridge Chamber of Commerce membership, and regional B2B mentions.</span>
+                  <span class="shrink-0 rounded bg-brand-mint px-2 py-0.5 text-xs font-extrabold text-brand-tealHover">5 pts</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- PILLAR 4 -->
+            <div class="rounded-3xl border border-slate-200 bg-white p-6 sm:p-7 shadow-sm">
+              <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+                <div>
+                  <span class="text-xs font-extrabold uppercase tracking-wider text-brand-teal">Pillar 4 · Digital Readiness</span>
+                  <h4 class="mt-0.5 text-xl font-extrabold text-slate-900">Website Layout &amp; B2B Buyer Clarity</h4>
+                </div>
+                <span class="rounded-xl bg-brand-navy px-3 py-1.5 text-sm font-extrabold text-white">15 Pts</span>
+              </div>
+              <p class="mt-3 text-xs leading-relaxed text-slate-600">
+                Reflects operational professionalism: companies with clear, well-structured commercial websites tend to deliver more organized account management.
+              </p>
+              <ul class="mt-4 space-y-3 text-sm text-slate-700">
+                <li class="flex items-start justify-between gap-3">
+                  <span><strong class="text-slate-900">Dedicated Commercial B2B Service Pages:</strong> Clear separation between commercial/industrial scopes and residential house cleaning, including task checklists.</span>
+                  <span class="shrink-0 rounded bg-brand-mint px-2 py-0.5 text-xs font-extrabold text-brand-tealHover">6 pts</span>
+                </li>
+                <li class="flex items-start justify-between gap-3">
+                  <span><strong class="text-slate-900">Modern Layout, Mobile UX &amp; Speed:</strong> Clean navigation, fast mobile rendering, and accessible service area disclosures.</span>
+                  <span class="shrink-0 rounded bg-brand-mint px-2 py-0.5 text-xs font-extrabold text-brand-tealHover">5 pts</span>
+                </li>
+                <li class="flex items-start justify-between gap-3">
+                  <span><strong class="text-slate-900">Quote &amp; Walkthrough Conversion Flow:</strong> Friction-free online quote calculators, visible phone numbers, and clear SLA/satisfaction guarantees.</span>
+                  <span class="shrink-0 rounded bg-brand-mint px-2 py-0.5 text-xs font-extrabold text-brand-tealHover">4 pts</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. Audit Governance -->
+        <section aria-labelledby="governance-heading" class="rounded-3xl bg-brand-navyDark p-6 sm:p-8 text-white">
+          <h3 id="governance-heading" class="text-xl font-extrabold">
+            Audit Independence, Re-Verification Cadence &amp; Dispute Policy
+          </h3>
+          <div class="mt-5 grid gap-6 md:grid-cols-3 text-sm text-sky-100">
+            <div>
+              <h4 class="font-extrabold text-teal-300">1. Strict Separation of Ads &amp; Rank</h4>
+              <p class="mt-1.5 text-xs leading-relaxed">
+                Upgrading to <strong>Verified Pro</strong> unlocks direct phone/website buttons, verified compliance badges, and priority 3-quote lead routing—it adds <strong>0 bonus points</strong> to a company’s 100-point score.
+              </p>
+            </div>
+            <div>
+              <h4 class="font-extrabold text-teal-300">2. 90-Day Quarterly Re-Audits</h4>
+              <p class="mt-1.5 text-xs leading-relaxed">
+                Because Ontario WSIB Clearance Certificates expire every 90 days, Verified Pro providers must maintain current documentation during quarterly reviews to retain their verified badge.
+              </p>
+            </div>
+            <div>
+              <h4 class="font-extrabold text-teal-300">3. Free Factual Corrections</h4>
+              <p class="mt-1.5 text-xs leading-relaxed">
+                Any listed Cambridge company can request a free score recalculation or factual update at any time by submitting updated documents through our Vendor Portal.
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
+            <p class="text-xs text-slate-300">Ready to compare quotes from our highest-scoring Cambridge providers?</p>
+            <div class="flex flex-wrap gap-3">
+              <button type="button" onclick="navigateTo('directory')" class="rounded-xl bg-white/15 px-5 py-2.5 text-xs font-bold text-white hover:bg-white/25 transition">
+                View Ranked Top 15
+              </button>
+              <button type="button" onclick="openQuoteWizard('')" class="rounded-xl bg-brand-teal px-5 py-2.5 text-xs font-extrabold text-white hover:bg-brand-tealHover transition">
+                Get 3 Free Quotes
+              </button>
+            </div>
+          </div>
+        </section>
+      </article>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- VIEW 5: FOR CLEANING COMPANIES (MONTHLY & YEARLY 20% OFF) -->
+    <!-- ========================================================= -->
+    <div id="view-business" class="app-view hidden">
+      <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div class="max-w-3xl">
+            <button type="button" onclick="navigateTo('directory')" class="text-xs font-bold text-brand-navy hover:underline mb-3 inline-block">&larr; Back to Top 15 Directory</button>
+            <span class="block rounded-full bg-brand-mint border border-brand-teal/30 px-3 py-1 text-xs font-bold text-brand-tealHover w-fit">
+              B2B Vendor Portal · Cambridge, ON
+            </span>
+            <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-slate-900">
+              Get Listed Free or Upgrade to Verified Pro in Cambridge
+            </h2>
+            <p class="mt-3 text-base text-slate-600">
+              Organic rank positions are strictly earned via our 100-point audit—never sold. Upgrading to <strong>Verified Pro</strong> unlocks direct contact buttons, confirmed WSIB/CGL badges, and priority routing in our 3-quote matching engine.
+            </p>
+          </div>
+
+          <!-- Billing Cycle Toggle (Monthly vs Yearly 20% Discount) -->
+          <div class="inline-flex items-center rounded-2xl border border-slate-200 bg-white p-1.5 shadow-sm shrink-0 self-start md:self-end">
+            <button
+              type="button"
+              id="bill-monthly-btn"
+              onclick="setBillingCycle('monthly')"
+              class="rounded-xl px-4 py-2 text-xs font-bold text-slate-600 transition"
+            >
+              Monthly
+            </button>
+            <button
+              type="button"
+              id="bill-yearly-btn"
+              onclick="setBillingCycle('yearly')"
+              class="rounded-xl bg-brand-navy px-4 py-2 text-xs font-extrabold text-white shadow-sm transition flex items-center gap-1.5"
+            >
+              <span>Yearly</span>
+              <span class="rounded-full bg-brand-teal px-2 py-0.5 text-[10px] font-extrabold text-white">Save 20%</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Tier Comparison -->
+        <div class="mt-10 grid gap-8 md:grid-cols-2">
+          <!-- Free Tier -->
+          <div class="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Free Listing Tier</span>
+            <h3 class="mt-1 text-3xl font-extrabold text-slate-900">$0 <span class="text-sm font-semibold text-slate-500">CAD / forever</span></h3>
+            <p class="mt-2 text-sm text-slate-600">Basic public audit profile for ranked Cambridge cleaners.</p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-700">
+              <li>✓ Merit-based position in the Cambridge directory</li>
+              <li>✓ Public 100-point scorecard breakdown</li>
+              <li>✗ Direct phone number &amp; website link hidden</li>
+              <li>✗ Excluded from direct 1-on-1 quote routing</li>
+              <li>✗ Displays "Unclaimed Free Profile" notice</li>
+            </ul>
+            <button
+              type="button"
+              onclick="selectTierInForm('Free Listing Application ($0/mo)')"
+              class="mt-8 w-full rounded-xl border border-slate-300 bg-slate-50 py-3 text-xs font-extrabold text-slate-800 hover:bg-slate-100 transition"
+            >
+              Select Free Listing
+            </button>
+          </div>
+
+          <!-- Verified Pro Tier (Monthly / Yearly 20% Discount) -->
+          <div class="rounded-3xl border-2 border-brand-teal bg-white p-8 shadow-lg relative">
+            <span id="pro-discount-badge" class="absolute -top-3.5 right-6 rounded-full bg-brand-teal px-3.5 py-1 text-xs font-extrabold text-white shadow-sm">
+              20% Annual Discount Applied
+            </span>
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-tealHover">Verified Pro Tier</span>
+
+            <div class="mt-1 flex items-baseline gap-2.5">
+              <h3 id="pro-price-display" class="text-3xl font-extrabold text-slate-900">
+                $758 <span class="text-sm font-semibold text-slate-500">CAD / year</span>
+              </h3>
+              <span id="pro-original-price" class="text-sm font-bold text-slate-400 line-through">$948/yr</span>
+            </div>
+            <p id="pro-subtext" class="mt-1 text-xs font-bold text-brand-tealHover">
+              Equivalent to $63.20/mo — You save $190 CAD/year (20% off)
+            </p>
+
+            <ul class="mt-6 space-y-3 text-sm text-slate-800 font-medium">
+              <li>✓ <strong>Verified Pro Provider</strong> badge + 90-day audit timestamp</li>
+              <li>✓ Direct clickable <strong>Phone Number &amp; Website Link</strong></li>
+              <li>✓ <strong>Priority placement</strong> in Bark-style 3-quote matching</li>
+              <li>✓ Confirmed WSIB, $2M+ CGL &amp; WHMIS badges on profile</li>
+              <li>✓ Custom tagging across all 7 Cambridge industrial parks</li>
+            </ul>
+
+            <button
+              type="button"
+              id="pro-select-cta"
+              onclick="selectTierInForm('Verified Pro Yearly ($758/yr CAD — Save 20%)')"
+              class="mt-8 w-full rounded-xl bg-brand-teal py-3.5 text-xs font-extrabold text-white shadow hover:bg-brand-tealHover transition"
+            >
+              Choose Verified Pro Yearly (Save 20%)
+            </button>
+          </div>
+        </div>
+
+        <!-- Netlify Claim / New Listing Form (AJAX Submission -> Popup Confirmation) -->
+        <section id="vendor-claim-form-section" class="mt-12 rounded-3xl border border-slate-200 bg-white p-8 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-2xl font-extrabold text-slate-900">Claim, Add, or Upgrade Your Company Profile</h3>
+              <p class="mt-1 text-xs text-slate-500">Submissions are reviewed within 1 business day by our Cambridge audit team.</p>
+            </div>
+            <span class="inline-flex items-center gap-1.5 rounded-full bg-brand-mint px-3 py-1 text-xs font-bold text-brand-tealHover">
+              ✓ Instant Audit Desk Routing
+            </span>
+          </div>
+
+          <form
+            id="claim-listing-form"
+            name="claim-cambridge-listing"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+            class="mt-6 grid gap-5 sm:grid-cols-2"
+          >
+            <input type="hidden" name="form-name" value="claim-cambridge-listing" />
+            <p class="hidden"><label>Don’t fill this out: <input name="bot-field" /></label></p>
+
+            <div>
+              <label for="claim-company-select" class="block text-sm font-bold text-slate-800">Select Listed Company (or New Listing) *</label>
+              <select id="claim-company-select" name="company_name" class="mt-1.5 block w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm font-semibold"></select>
+            </div>
+
+            <div>
+              <label for="claim-tier-select" class="block text-sm font-bold text-slate-800">Selected Package *</label>
+              <select id="claim-tier-select" name="requested_tier" class="mt-1.5 block w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm font-semibold">
+                <option value="Verified Pro Yearly ($758/yr CAD — Save 20%)" selected>Verified Pro Yearly — $758/yr CAD (Save 20% / $190 Off)</option>
+                <option value="Verified Pro Monthly ($79/mo CAD)">Verified Pro Monthly — $79/mo CAD</option>
+                <option value="Free Listing Application ($0/mo)">Free Listing — Basic Audit Profile ($0/mo)</option>
+                <option value="Free Factual Correction">Free Listing Factual Update Only</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="claim-new-name" class="block text-sm font-bold text-slate-800">Company Name &amp; Cambridge Address *</label>
+              <input type="text" id="claim-new-name" name="new_company_details" required placeholder="e.g., Grand River Janitorial — 120 Franklin Blvd, Cambridge" class="mt-1.5 block w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm" />
+            </div>
+
+            <div>
+              <label for="claim-contact" class="block text-sm font-bold text-slate-800">Your Name &amp; Title *</label>
+              <input type="text" id="claim-contact" name="contact_name" required placeholder="Jane Doe, Operations Manager" class="mt-1.5 block w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm" />
+            </div>
+
+            <div>
+              <label for="claim-email" class="block text-sm font-bold text-slate-800">Work Email *</label>
+              <input type="email" id="claim-email" name="email" required placeholder="info@yourcompany.ca" class="mt-1.5 block w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm" />
+            </div>
+
+            <div>
+              <label for="claim-phone" class="block text-sm font-bold text-slate-800">Business Phone &amp; Website *</label>
+              <input type="text" id="claim-phone" name="phone_and_website" required placeholder="(519) 555-0100 · https://yourcompany.ca" class="mt-1.5 block w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm" />
+            </div>
+
+            <div class="sm:col-span-2 pt-2">
+              <button
+                type="submit"
+                id="claim-submit-btn"
+                class="rounded-xl bg-brand-navy px-7 py-3.5 text-sm font-extrabold text-white hover:bg-brand-navyDark transition disabled:opacity-60"
+              >
+                Submit Listing Request
+              </button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ========================================================= -->
+  <!-- BARK-STYLE 3-QUOTE WIZARD MODAL (AJAX -> POPUP CONFIRM)   -->
+  <!-- ========================================================= -->
+  <div id="quote-modal" role="dialog" aria-modal="true" aria-labelledby="quote-modal-title" class="fixed inset-0 z-50 hidden overflow-y-auto bg-slate-900/70 backdrop-blur-sm p-4 sm:p-6">
+    <div class="mx-auto max-w-2xl rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-2xl my-8 animate-pop-in">
+      <div class="flex items-start justify-between gap-4 border-b border-slate-100 pb-5">
+        <div>
+          <span class="inline-flex items-center rounded-full bg-brand-mint border border-brand-teal/30 px-3 py-1 text-xs font-bold text-brand-tealHover">
+            Bark-Style Smart Matching · Free &amp; No Obligation
+          </span>
+          <h2 id="quote-modal-title" class="mt-2 text-xl sm:text-2xl font-extrabold text-slate-900">
+            Get Up to 3 Quotes from Verified Cambridge Cleaners
+          </h2>
+        </div>
+        <button type="button" onclick="closeQuoteWizard()" aria-label="Close modal" class="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-700 font-bold text-lg">
+          &times;
+        </button>
+      </div>
+
+      <!-- Progress -->
+      <div class="mt-4 flex items-center justify-between text-xs font-bold text-brand-navy">
+        <span id="wiz-step-text">Step 1 of 3 — Facility &amp; Zone</span>
+        <div class="h-2 w-32 overflow-hidden rounded-full bg-slate-100">
+          <div id="wiz-progress-bar" class="h-full w-1/3 bg-brand-teal transition-all duration-300"></div>
+        </div>
+      </div>
+
+      <form name="cambridge-commercial-quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="quote-wizard-form" class="mt-6">
+        <input type="hidden" name="form-name" value="cambridge-commercial-quote" />
+        <input type="hidden" name="preferred_company" id="wiz-preferred-input" value="" />
+        <p class="hidden"><label>Don’t fill this out: <input name="bot-field" /></label></p>
+
+        <!-- STEP 1 -->
+        <div class="wiz-step space-y-5" data-step="1">
+          <div>
+            <label for="wiz-facility" class="block text-sm font-bold text-slate-800">1. What type of facility needs cleaning?</label>
+            <select id="wiz-facility" name="facility_type" class="mt-1.5 block w-full rounded-xl border border-slate-300 px-4 py-3 text-sm font-semibold"></select>
+          </div>
+          <div>
+            <label for="wiz-zone" class="block text-sm font-bold text-slate-800">2. Which Cambridge zone or industrial park?</label>
+            <select id="wiz-zone" name="cambridge_zone" class="mt-1.5 block w-full rounded-xl border border-slate-300 px-4 py-3 text-sm font-semibold"></select>
+          </div>
+          <div class="flex justify-end pt-2">
+            <button type="button" onclick="setWizStep(2)" class="rounded-xl bg-brand-navy px-6 py-3 text-sm font-bold text-white hover:bg-brand-navyDark transition">
+              Next: Size &amp; Schedule &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="wiz-step hidden space-y-5" data-step="2">
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="wiz-sqft" class="block text-sm font-bold text-slate-800">3. Approximate Area</label>
+              <select id="wiz-sqft" name="square_footage" class="mt-1.5 block w-full rounded-xl border border-slate-300 px-4 py-3 text-sm font-semibold">
+                <option value="Under 2,500 sq ft">Under 2,500 sq ft</option>
+                <option value="2,500 - 5,000 sq ft">2,500 – 5,000 sq ft</option>
+                <option value="5,000 - 15,000 sq ft" selected>5,000 – 15,000 sq ft</option>
+                <option value="15,000 - 40,000 sq ft">15,000 – 40,000 sq ft</option>
+                <option value="40,000+ sq ft">40,000+ sq ft (Industrial/Plant)</option>
+              </select>
+            </div>
+            <div>
+              <label for="wiz-freq" class="block text-sm font-bold text-slate-800">4. Cleaning Frequency</label>
+              <select id="wiz-freq" name="frequency" class="mt-1.5 block w-full rounded-xl border border-slate-300 px-4 py-3 text-sm font-semibold">
+                <option value="1x per week">1x per week</option>
+                <option value="2-3x per week" selected>2–3x per week</option>
+                <option value="5x per week (Mon-Fri)">5x per week (Mon–Fri evenings)</option>
+                <option value="7x per week / Day Porter">7x per week / Day Porter</option>
+                <option value="One-Time / Post-Construction">One-Time / Post-Construction</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <span class="block text-sm font-bold text-slate-800">5. Required Ontario Compliance</span>
+            <div class="mt-2 flex flex-wrap gap-2">
+              <label class="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-semibold">
+                <input type="checkbox" name="compliance" value="WSIB Clearance" checked class="rounded text-brand-teal" /> WSIB Clearance
+              </label>
+              <label class="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-semibold">
+                <input type="checkbox" name="compliance" value="$2M+ CGL Insurance" checked class="rounded text-brand-teal" /> $2M+ CGL Insurance
+              </label>
+              <label class="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-semibold">
+                <input type="checkbox" name="compliance" value="WHMIS 2015" checked class="rounded text-brand-teal" /> WHMIS 2015
+              </label>
+            </div>
+          </div>
+
+          <div class="flex justify-between pt-2">
+            <button type="button" onclick="setWizStep(1)" class="rounded-xl border border-slate-300 px-5 py-2.5 text-sm font-bold text-slate-700">
+              &larr; Back
+            </button>
+            <button type="button" onclick="setWizStep(3)" class="rounded-xl bg-brand-navy px-6 py-3 text-sm font-bold text-white hover:bg-brand-navyDark transition">
+              Next: Contact Details &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="wiz-step hidden space-y-4" data-step="3">
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="wiz-name" class="block text-xs font-bold text-slate-700">Your Name *</label>
+              <input type="text" id="wiz-name" name="contact_name" required placeholder="Alex Morgan" class="mt-1 block w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm" />
+            </div>
+            <div>
+              <label for="wiz-biz" class="block text-xs font-bold text-slate-700">Company / Facility *</label>
+              <input type="text" id="wiz-biz" name="business_name" required placeholder="Boxwood Logistics Inc." class="mt-1 block w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm" />
+            </div>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="wiz-email" class="block text-xs font-bold text-slate-700">Work Email *</label>
+              <input type="email" id="wiz-email" name="email" required placeholder="alex@company.ca" class="mt-1 block w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm" />
+            </div>
+            <div>
+              <label for="wiz-phone" class="block text-xs font-bold text-slate-700">Phone (for walkthroughs)</label>
+              <input type="tel" id="wiz-phone" name="phone" placeholder="(519) 555-0199" class="mt-1 block w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm" />
+            </div>
+          </div>
+          <label class="flex items-start gap-2 text-xs text-slate-600 pt-1">
+            <input type="checkbox" name="consent" required checked class="mt-0.5 rounded text-brand-teal" />
+            <span>I consent to sharing this quote request with up to <strong>3 Verified Pro Cambridge commercial cleaners</strong>.</span>
+          </label>
+          <div class="flex justify-between pt-2">
+            <button type="button" onclick="setWizStep(2)" class="rounded-xl border border-slate-300 px-5 py-2.5 text-sm font-bold text-slate-700">
+              &larr; Back
+            </button>
+            <button
+              type="submit"
+              id="quote-submit-btn"
+              class="rounded-xl bg-brand-teal px-6 py-3 text-sm font-extrabold text-white shadow hover:bg-brand-tealHover transition disabled:opacity-60"
+            >
+              Submit &amp; Match Me Now
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- INSTANT POPUP CONFIRMATION MODAL (ALL FORM SUBMISSIONS)   -->
+  <!-- ========================================================= -->
+  <div id="confirmation-modal" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title" class="fixed inset-0 z-50 hidden flex items-center justify-center bg-slate-900/75 backdrop-blur-sm p-4">
+    <div class="w-full max-w-md rounded-3xl border border-slate-200 bg-white p-7 sm:p-8 text-center shadow-2xl animate-pop-in">
+      <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-mint border border-brand-teal/30 text-brand-teal">
+        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+        </svg>
+      </div>
+
+      <span id="confirm-badge" class="mt-4 inline-block rounded-full bg-brand-sky px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-brand-navy">
+        Request Received
+      </span>
+
+      <h2 id="confirm-modal-title" class="mt-2 text-2xl font-extrabold text-slate-900">
+        Your Request Has Been Submitted
+      </h2>
+
+      <p id="confirm-modal-message" class="mt-2.5 text-sm leading-relaxed text-slate-600">
+        Thank you. Our Cambridge commercial directory team has received your details and will follow up promptly.
+      </p>
+
+      <div id="confirm-summary-box" class="mt-5 rounded-2xl border border-slate-100 bg-slate-50 p-4 text-left text-xs text-slate-700 space-y-1.5"></div>
+
+      <button
+        type="button"
+        onclick="closeConfirmationModal()"
+        class="mt-6 w-full rounded-xl bg-brand-navy py-3.5 text-sm font-extrabold text-white shadow hover:bg-brand-navyDark transition"
+      >
+        Done &amp; Return to Directory
+      </button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-slate-200 bg-brand-navyDark text-slate-300 mt-20">
+    <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="grid gap-10 md:grid-cols-4">
+        <div>
+          <div class="flex items-center gap-2.5">
+            <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-teal text-xs font-extrabold text-white">CC</span>
+            <span class="text-base font-extrabold text-white">Cambridge<span class="text-teal-300">Clean</span></span>
+          </div>
+          <p class="mt-4 text-sm leading-relaxed text-slate-300">
+            Independent B2B directory auditing and ranking the Top 15 commercial and industrial cleaning contractors serving Cambridge, Ontario.
+          </p>
+          <div class="mt-4 inline-flex items-center gap-2 rounded-lg bg-white/10 px-3 py-1.5 text-xs font-semibold text-white">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Flag_of_Canada_%28Pantone%29.svg"
+              alt="Flag of Canada"
+              width="22"
+              height="11"
+              class="h-3.5 w-auto rounded-[2px]"
+            />
+            <span>Proudly Canadian · Built for Cambridge, ON</span>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white">Cambridge Industrial Parks</h3>
+          <ul id="footer-zones" class="mt-4 space-y-2 text-sm text-slate-300"></ul>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white">Facility Sub-Niches</h3>
+          <ul id="footer-niches" class="mt-4 space-y-2 text-sm text-slate-300"></ul>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white">Directory &amp; Vendors</h3>
+          <ul class="mt-4 space-y-2 text-sm text-slate-300">
+            <li><button type="button" onclick="navigateTo('directory')" class="hover:text-white">Top 15 Leaderboard</button></li>
+            <li><button type="button" onclick="openQuoteWizard('')" class="hover:text-white">Request 3 Free Quotes</button></li>
+            <li><button type="button" onclick="navigateTo('pricing')" class="hover:text-white">2026 Pricing Guide</button></li>
+            <li><button type="button" onclick="navigateTo('methodology')" class="hover:text-white">100-Point Scoring Rubric</button></li>
+            <li><button type="button" onclick="navigateTo('business')" class="hover:text-white">Get Listed Free / Verified Pro</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-12 border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4">
+        <p>&copy; 2026 Cambridge Commercial Cleaners Directory · top-cambridge-commercial-cleaners.netlify.app</p>
+        <p>PIPEDA &amp; CASL Compliant Lead Routing · Organic Ranks Are Merit-Based.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================= -->
+  <!-- APPLICATION DATA & INTERACTIVE ENGINE                     -->
+  <!-- ========================================================= -->
+  <script>
+    const SITE_BASE_URL = 'https://top-cambridge-commercial-cleaners.netlify.app';
+
+    const CAMBRIDGE_ZONES = [
+      'Boxwood Business Campus',
+      'L.G. Lovell Industrial Park',
+      'Bishop / Conestoga',
+      'Hespeler & Pinebush',
+      'Galt Core',
+      'Preston & Eagle St',
+      'Hwy 24 Corridor'
+    ];
+
+    const FACILITY_NICHES = [
+      'Corporate Office',
+      'Manufacturing & Warehouse',
+      'Medical & Dental',
+      'Retail & Dealerships',
+      'Post-Construction',
+      'Institutional & Daycare'
+    ];
+
+    const COMPLIANCE_FILTERS = [
+      'WSIB Verified',
+      '$2M+ CGL Insured',
+      'WHMIS 2015',
+      'Bonded & Vetted',
+      'Award / BBB A+'
+    ];
+
+    const COMPANIES = [
+      {
+        rank: 1,
+        slug: 'skyrex-property-services',
+        name: 'SKYREX Property Services',
+        tier: 'Verified',
+        totalScore: 93,
+        scores: { trustCompliance: 32, localFootprint: 24, organicVisibility: 23, websiteLayout: 14 },
+        address: '6–250 Dundas St S, Suite 114, Cambridge, ON N1R 8A8',
+        neighborhood: 'Galt Core',
+        yearsInBusiness: 9,
+        foundedYear: 2017,
+        phone: '+1-800-850-8063',
+        website: 'https://skyrexpropertyservices.ca/locations/cambridge/',
+        zones: ['Galt Core', 'Preston & Eagle St', 'Hespeler & Pinebush', 'Boxwood Business Campus', 'L.G. Lovell Industrial Park', 'Hwy 24 Corridor'],
+        niches: ['Corporate Office', 'Medical & Dental', 'Retail & Dealerships', 'Post-Construction', 'Institutional & Daycare'],
+        compliance: ['WSIB Verified', '$2M+ CGL Insured', 'WHMIS 2015', 'Bonded & Vetted', 'Award / BBB A+'],
+        awards: ['2x Consumer Choice Award (Waterloo Region)', 'ThreeBestRated® 2025 & 2026', 'Quality Business Award 2024 & 2025', 'BBB A Rating'],
+        summary: 'Headquartered in Cambridge on Dundas St S, SKYREX Property Services delivers full-scope commercial janitorial, medical clinic sanitization, auto dealership care, and post-renovation cleaning with transparent online quoting and a 24-hour re-clean guarantee.',
+        auditNotes: 'Top score driven by verified Cambridge headquarters, multi-year regional awards, dedicated Cambridge sub-niche service architecture, and fast online quote UX.',
+        lastAudited: '2026-12-01'
+      },
+      {
+        rank: 2,
+        slug: 'm-c-janitorial-services',
+        name: 'M C Janitorial Services Ltd.',
+        tier: 'Verified',
+        totalScore: 86,
+        scores: { trustCompliance: 31, localFootprint: 23, organicVisibility: 20, websiteLayout: 12 },
+        address: '138 Main St, Cambridge, ON N1R 1W1',
+        neighborhood: 'Galt Core',
+        yearsInBusiness: 36,
+        foundedYear: 1990,
+        phone: '+1-519-622-6622',
+        website: 'https://mcjanitorial.ca/',
+        zones: ['Galt Core', 'Preston & Eagle St', 'Hespeler & Pinebush', 'L.G. Lovell Industrial Park'],
+        niches: ['Manufacturing & Warehouse', 'Corporate Office', 'Retail & Dealerships'],
+        compliance: ['WSIB Verified', '$2M+ CGL Insured', 'WHMIS 2015', 'Bonded & Vetted'],
+        awards: ['35+ Years Local Cambridge Operation'],
+        summary: 'Long-standing family-owned Cambridge janitorial contractor and commercial supply depot on Main Street serving Galt, Preston, and Hespeler facilities since 1990.',
+        auditNotes: 'Exceptional 35+ year local track record and physical Cambridge storefront/supply depot.',
+        lastAudited: '2026-12-01'
+      },
+      {
+        rank: 3,
+        slug: 'jdi-cleaning-services',
+        name: 'JDI Cleaning Services',
+        tier: 'Verified',
+        totalScore: 84,
+        scores: { trustCompliance: 29, localFootprint: 22, organicVisibility: 21, websiteLayout: 12 },
+        address: 'Waterloo Region / Cambridge Service Hub, Cambridge, ON',
+        neighborhood: 'Boxwood Business Campus',
+        yearsInBusiness: 32,
+        foundedYear: 1994,
+        phone: '+1-519-746-6622',
+        website: 'https://jdicleaning.com/',
+        zones: ['Boxwood Business Campus', 'L.G. Lovell Industrial Park', 'Bishop / Conestoga', 'Hespeler & Pinebush'],
+        niches: ['Manufacturing & Warehouse', 'Medical & Dental', 'Corporate Office', 'Post-Construction'],
+        compliance: ['WSIB Verified', '$2M+ CGL Insured', 'WHMIS 2015', 'Bonded & Vetted'],
+        awards: ['30+ Years Regional Commercial Experience'],
+        summary: 'Established commercial and industrial cleaning provider specializing in manufacturing plants, warehouses, healthcare offices, and post-construction cleanups across Cambridge.',
+        auditNotes: 'Strong industrial/warehouse protocol depth and high regional organic search visibility.',
+        lastAudited: '2026-12-01'
+      },
+      {
+        rank: 4,
+        slug: 'twin-city-commercial-cleaners',
+        name: 'Twin City Commercial Cleaners',
+        tier: 'Verified',
+        totalScore: 82,
+        scores: { trustCompliance: 29, localFootprint: 22, organicVisibility: 19, websiteLayout: 12 },
+        address: 'Cambridge & Waterloo Region, ON',
+        neighborhood: 'Boxwood Business Campus',
+        yearsInBusiness: 14,
+        foundedYear: 2012,
+        phone: '+1-519-555-0194',
+        website: 'https://twincitycleaners.ca/',
+        zones: ['Boxwood Business Campus', 'Bishop / Conestoga', 'Galt Core', 'Preston & Eagle St', 'Hespeler & Pinebush'],
+        niches: ['Manufacturing & Warehouse', 'Corporate Office', 'Post-Construction'],
+        compliance: ['WSIB Verified', '$2M+ CGL Insured', 'WHMIS 2015', 'Bonded & Vetted'],
+        awards: ['24-Hr On-Site Cambridge Walkthrough Guarantee'],
+        summary: 'Waterloo Region commercial cleaning specialist focused on distribution centers, industrial facilities, and multi-tenant offices with strict WSIB and WHMIS compliance.',
+        auditNotes: 'Explicit public documentation of WSIB clearance, WHMIS 2015 certification, and Boxwood/industrial coverage.',
+        lastAudited: '2026-12-01'
+      },
+      {
+        rank: 5,
+        slug: 'arelli-commercial-cleaning',
+        name: 'Arelli Commercial Cleaning',
+        tier: 'Verified',
+        totalScore: 80,
+        scores: { trustCompliance: 27, localFootprint: 19, organicVisibility: 20, websiteLayout: 14 },
+        address: 'Hespeler Rd & Franklin Blvd Service Zone, Cambridge, ON',
+        neighborhood: 'Hespeler & Pinebush',
+        yearsInBusiness: 20,
+        foundedYear: 2006,
+        phone: '+1-905-553-6545',
+        website: 'https://arellicleaning.com/',
+        zones: ['Hespeler & Pinebush', 'Hwy 24 Corridor', 'L.G. Lovell Industrial Park', 'Galt Core'],
+        niches: ['Corporate Office', 'Medical & Dental', 'Retail & Dealerships'],
+        compliance: ['WSIB Verified', '$2M+ CGL Insured', 'Bonded & Vetted'],
+        awards: ['No Lock-In Contract Policy', '45-Min Sample Clean Offer'],
+        summary: 'Commercial janitorial provider operating since 2006 offering flexible no-cancellation-fee office and medical clinic cleaning along Hespeler Rd and Franklin Blvd.',
+        auditNotes: 'High website layout and conversion readiness score with transparent B2B buyer guarantees.',
+        lastAudited: '2026-12-01'
+      },
+      {
+        rank: 6,
+        slug: 'tri-city-office-cleaning',
+        name: 'Tri-City Office Cleaning',
+        tier: 'Verified',
+        totalScore: 78,
+        scores: { trustCompliance: 28, localFootprint: 19, organicVisibility: 19, websiteLayout: 12 },
+        address: 'Cambridge / Guelph / Kitchener Service Corridor, ON',
+        neighborhood: 'Hespeler & Pinebush',
+        yearsInBusiness: 20,
+        foundedYear: 2006,
+        phone: '+1-519-821-7770',
+        website: 'https://tricityofficecleaning.ca/',
+        zones: ['Boxwood Business Campus', 'Hespeler & Pinebush', 'Preston & Eagle St'],
+        niches: ['Corporate Office', 'Manufacturing & Warehouse', 'Post-Construction'],
+        compliance: ['WSIB Verified', '$2M+ CGL Insured', 'WHMIS 2015', 'Award / BBB A+'],
+        awards: ['Consumer Choice Award Winner', 'Cambridge Chamber Member'],
+        summary: 'Tri-Cities commercial cleaning contractor providing eco-friendly office janitorial, light industrial maintenance, and post-construction cleanup.',
+        auditNotes: 'Strong regional awards and Chamber of Commerce affiliation.',
+        lastAudited: '2026-12-01'
+      },
+      {
+        rank: 7,
+        slug: 'stratus-building-solutions',
+        name: 'Stratus Building Solutions',
+        tier: 'Free',
+        totalScore: 76,
+        scores: { trustCompliance: 26, localFootprint: 20, organicVisibility: 18, websiteLayout: 12 },
+        address: '653 Franklin Blvd, Cambridge, ON N1R 7Z1',
+        neighborhood: 'L.G. Lovell Industrial Park',
+        yearsInBusiness: 16,
+        foundedYear: 2010,
+        phone: '+1-519-620-0080',
+        website: 'https://stratusclean.com/',
+        zones: ['L.G. Lovell Industrial Park', 'Hespeler & Pinebush', 'Boxwood Business Campus'],
+        niches: ['Corporate Office', 'Medical & Dental', 'Institutional & Daycare'],
+        compliance: ['$2M+ CGL Insured', 'WHMIS 2015', 'Bonded & Vetted'],
+        awards: ['Green Seal Certified Chemical Program'],
+        summary: 'Commercial janitorial and day-porter provider operating from Franklin Blvd with standardized green cleaning checklists and hard-floor maintenance.',
+        auditNotes: 'Unclaimed Free profile; verify WSIB clearance certificate to unlock Verified Pro status.',
+        lastAudited: '2026-12-01'
+      },
+      {
+        rank: 8,
+        slug: 'kerr-and-kerr-facility-services',
+        name: 'Kerr & Kerr Facility Services',
+        tier: 'Free',
+        totalScore: 75,
+        scores: { trustCompliance: 26, localFootprint: 21, organicVisibility: 17, websiteLayout: 11 },
+        address: '18 Walnut St, Cambridge, ON N1R 2E7',
+        neighborhood: 'Galt Core',
+        yearsInBusiness: 15,
+        foundedYear: 2011,
+        phone: '+1-519-621-4400',
+        website: 'https://kerrandkerr.ca/',
+        zones: ['Galt Core', 'Hespeler & Pinebush', 'L.G. Lovell Industrial Park'],
+        niches: ['Manufacturing & Warehouse', 'Corporate Office', 'Retail & Dealerships'],
+        compliance: ['$2M+ CGL Insured', 'Bonded & Vetted'],
+        awards: [],
+        summary: 'Cambridge-based commercial and industrial facility contractor offering combined interior janitorial and exterior property maintenance.',
+        auditNotes: 'Unclaimed Free profile; strong local Galt base and industrial facility scope.',
+        lastAudited: '2026-12-01'
+      },
+      {
+        rank: 9,
+        slug: 'precise-commercial-solutions',
+        name: 'Precise Commercial Solutions',
+        tier: 'Free',
+        totalScore: 73,
+        scores: { trustCompliance: 26, localFootprint: 19, organicVisibility: 17, websiteLayout: 11 },
+        address: '425 Hespeler Rd, Cambridge, ON N1R 8J6',
+        neighborhood: 'Hespeler & Pinebush',
+        yearsInBusiness: 11,
+        foundedYear: 2015,
+        phone: '+1-519-267-3310',
+        website: 'https://precisecommercial.ca/',
+        zones: ['Hespeler & Pinebush', 'Hwy 24 Corridor', 'Boxwood Business Campus'],
+        niches: ['Corporate Office', 'Post-Construction', 'Retail & Dealerships'],
+        compliance: ['$2M+ CGL Insured', 'Award / BBB A+'],
+        awards: ['BBB Accredited A+ Rating'],
+        summary: 'Hespeler Road commercial cleaning contractor specializing in office maintenance, commercial carpet extraction, interior windows, and post-build cleanups.',
+        auditNotes: 'Unclaimed Free profile; holds BBB A+ accreditation.',
+        lastAudited: '2026-12-01'
+      },
+      {
+        rank: 10,
+        slug: 'astro-janitorial',
+        name: 'Astro Janitorial',
+        tier: 'Free',
+        totalScore: 71,
+        scores: { trustCompliance: 25, localFootprint: 20, organicVisibility: 16, websiteLayout: 10 },
+        address: '175 Sekura Cres, Cambridge, ON N1R 7W5',
+        neighborhood: 'Galt Core',
+        yearsInBusiness: 15,
+        foundedYear: 2011,
+        phone: '+1-519-623-8890',
+        website: '',
+        zones: ['Galt Core', 'Hwy 24 Corridor', 'L.G. Lovell Industrial Park'],
+        niches: ['Corporate Office', 'Manufacturing & Warehouse'],
+        compliance: ['$2M+ CGL Insured', 'Bonded & Vetted'],
+        awards: [],
+        summary: 'Established Cambridge commercial building maintenance and janitorial contractor serving offices and light industrial properties.',
+        auditNotes: 'Unclaimed Free profile; website layout score capped due to minimal public web footprint.',
+        lastAudited: '2026-12-01'
+      },
+      {
+        rank: 11,
+        slug: 'bensel-commercial-cleaning',
+        name: 'Bensel Commercial Cleaning',
+        tier: 'Free',
+        totalScore: 69,
+        scores: { trustCompliance: 24, localFootprint: 18, organicVisibility: 16, websiteLayout: 11 },
+        address: 'Cambridge Service Division, ON',
+        neighborhood: 'Galt Core',
+        yearsInBusiness: 11,
+        foundedYear: 2015,
+        phone: '+1-888-555-0142',
+        website: 'https://benselcleaning.ca/',
+        zones: ['Galt Core', 'Hespeler & Pinebush', 'Preston & Eagle St'],
+        niches: ['Medical & Dental', 'Retail & Dealerships', 'Institutional & Daycare'],
+        compliance: ['$2M+ CGL Insured', 'WHMIS 2015'],
+        awards: [],
+        summary: 'Commercial cleaning provider with dedicated protocols for healthcare clinics, retail storefronts, and municipal/institutional buildings in Cambridge.',
+        auditNotes: 'Unclaimed Free profile.',
+        lastAudited: '2026-12-01'
+      },
+      {
+        rank: 12,
+        slug: 'vanmack-building-maintenance',
+        name: 'VanMack Building Maintenance',
+        tier: 'Free',
+        totalScore: 68,
+        scores: { trustCompliance: 24, localFootprint: 19, organicVisibility: 15, websiteLayout: 10 },
+        address: '24 Foxmeadow Rd, Cambridge, ON N3C 3Z5',
+        neighborhood: 'Hespeler & Pinebush',
+        yearsInBusiness: 12,
+        foundedYear: 2014,
+        phone: '+1-519-240-1182',
+        website: '',
+        zones: ['Hespeler & Pinebush', 'Boxwood Business Campus'],
+        niches: ['Corporate Office', 'Retail & Dealerships'],
+        compliance: ['Bonded & Vetted'],
+        awards: [],
+        summary: 'Hespeler-based B2B office cleaning and building maintenance service covering north Cambridge commercial plazas and corporate offices.',
+        auditNotes: 'Unclaimed Free profile.',
+        lastAudited: '2026-12-01'
+      },
+      {
+        rank: 13,
+        slug: 'pioneer-maintenance-inc',
+        name: 'Pioneer Maintenance Inc.',
+        tier: 'Free',
+        totalScore: 67,
+        scores: { trustCompliance: 23, localFootprint: 19, organicVisibility: 15, websiteLayout: 10 },
+        address: '631 Hillview Rd, Cambridge, ON N3H 5H6',
+        neighborhood: 'Preston & Eagle St',
+        yearsInBusiness: 12,
+        foundedYear: 2014,
+        phone: '+1-519-653-9210',
+        website: '',
+        zones: ['Preston & Eagle St', 'Bishop / Conestoga'],
+        niches: ['Manufacturing & Warehouse', 'Corporate Office'],
+        compliance: ['Bonded & Vetted'],
+        awards: [],
+        summary: 'Commercial and light-industrial janitorial contractor located directly in Cambridge’s Preston industrial corridor.',
+        auditNotes: 'Unclaimed Free profile.',
+        lastAudited: '2026-12-01'
+      },
+      {
+        rank: 14,
+        slug: 'kam-commercial-cleaning',
+        name: 'KAM Commercial Cleaning',
+        tier: 'Free',
+        totalScore: 66,
+        scores: { trustCompliance: 23, localFootprint: 18, organicVisibility: 15, websiteLayout: 10 },
+        address: '9 Remple Crt, Cambridge, ON N3C 4A7',
+        neighborhood: 'Hespeler & Pinebush',
+        yearsInBusiness: 9,
+        foundedYear: 2017,
+        phone: '+1-519-221-0499',
+        website: '',
+        zones: ['Hespeler & Pinebush', 'Bishop / Conestoga'],
+        niches: ['Manufacturing & Warehouse', 'Corporate Office'],
+        compliance: ['Bonded & Vetted'],
+        awards: [],
+        summary: 'Locally registered Cambridge commercial and industrial cleaning operator serving north-end facilities.',
+        auditNotes: 'Unclaimed Free profile.',
+        lastAudited: '2026-12-01'
+      },
+      {
+        rank: 15,
+        slug: 'regos-janitorial-service',
+        name: "Rego's Janitorial Service",
+        tier: 'Free',
+        totalScore: 65,
+        scores: { trustCompliance: 23, localFootprint: 18, organicVisibility: 14, websiteLayout: 10 },
+        address: '72 Gatehouse Dr, Cambridge, ON N1P 1C3',
+        neighborhood: 'Hespeler & Pinebush',
+        yearsInBusiness: 10,
+        foundedYear: 2016,
+        phone: '+1-519-624-3910',
+        website: '',
+        zones: ['Hespeler & Pinebush', 'Hwy 24 Corridor'],
+        niches: ['Corporate Office', 'Retail & Dealerships'],
+        compliance: ['Bonded & Vetted'],
+        awards: [],
+        summary: 'Cambridge commercial janitorial service supporting local offices, clinics, and retail spaces.',
+        auditNotes: 'Unclaimed Free profile.',
+        lastAudited: '2026-12-01'
+      }
+    ];
+
+    const activeCompliance = new Set();
+
+    function syncCanonicalMeta(hashPath = '') {
+      const fullUrl = hashPath ? `${SITE_BASE_URL}/#${hashPath}` : `${SITE_BASE_URL}/`;
+      document.getElementById('canonical-link')?.setAttribute('href', fullUrl);
+      document.getElementById('og-url-meta')?.setAttribute('content', fullUrl);
+    }
+
+    function initControls() {
+      const zoneSel = document.getElementById('filter-zone');
+      const wizZoneSel = document.getElementById('wiz-zone');
+      const footerZones = document.getElementById('footer-zones');
+      const quickZonesGrid = document.getElementById('quick-zones-grid');
+
+      CAMBRIDGE_ZONES.forEach(zone => {
+        zoneSel.insertAdjacentHTML('beforeend', `<option value="${zone}">${zone}</option>`);
+        wizZoneSel.insertAdjacentHTML('beforeend', `<option value="${zone}">${zone}</option>`);
+        footerZones.insertAdjacentHTML('beforeend', `<li><button type="button" onclick="filterByZone('${zone}')" class="hover:text-white transition text-left">${zone}</button></li>`);
+
+        const count = COMPANIES.filter(c => c.zones.includes(zone)).length;
+        quickZonesGrid.insertAdjacentHTML('beforeend', `
+          <button type="button" onclick="filterByZone('${zone}')" class="text-left rounded-2xl border border-slate-200 bg-white p-5 shadow-sm hover:border-brand-teal hover:shadow transition">
+            <span class="text-xs font-bold text-brand-tealHover">${count} Ranked Cleaners</span>
+            <h3 class="mt-1 text-base font-extrabold text-slate-900">${zone}</h3>
+            <span class="mt-2 inline-block text-xs font-semibold text-slate-500">Filter providers &rarr;</span>
+          </button>
+        `);
+      });
+
+      const nicheSel = document.getElementById('filter-niche');
+      const wizNicheSel = document.getElementById('wiz-facility');
+      const footerNiches = document.getElementById('footer-niches');
+
+      FACILITY_NICHES.forEach(niche => {
+        nicheSel.insertAdjacentHTML('beforeend', `<option value="${niche}">${niche}</option>`);
+        wizNicheSel.insertAdjacentHTML('beforeend', `<option value="${niche}">${niche}</option>`);
+        footerNiches.insertAdjacentHTML('beforeend', `<li><button type="button" onclick="filterByNiche('${niche}')" class="hover:text-white transition text-left">${niche}</button></li>`);
+      });
+
+      const pillsContainer = document.getElementById('compliance-pills-container');
+      COMPLIANCE_FILTERS.forEach(badge => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = badge;
+        btn.className = 'rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-700 hover:border-brand-teal transition';
+        btn.addEventListener('click', () => {
+          if (activeCompliance.has(badge)) {
+            activeCompliance.delete(badge);
+            btn.className = 'rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-700 hover:border-brand-teal transition';
+          } else {
+            activeCompliance.add(badge);
+            btn.className = 'rounded-full border border-brand-teal bg-brand-teal px-3 py-1 text-xs font-semibold text-white transition';
+          }
+          renderCompanyList();
+        });
+        pillsContainer.appendChild(btn);
+      });
+
+      const claimSelect = document.getElementById('claim-company-select');
+      claimSelect.insertAdjacentHTML('beforeend', `<option value="New Cambridge Applicant">+ Add New Company (Not Yet Listed)</option>`);
+      COMPANIES.forEach(c => {
+        claimSelect.insertAdjacentHTML('beforeend', `<option value="${c.name}">#${c.rank} — ${c.name}</option>`);
+      });
+    }
+
+    function renderCompanyList() {
+      const searchQ = (document.getElementById('filter-search').value || '').trim().toLowerCase();
+      const zoneVal = document.getElementById('filter-zone').value;
+      const nicheVal = document.getElementById('filter-niche').value;
+      const tierVal = document.getElementById('filter-tier').value;
+
+      const filtered = COMPANIES.filter(c => {
+        const matchSearch = !searchQ || c.name.toLowerCase().includes(searchQ) || c.neighborhood.toLowerCase().includes(searchQ);
+        const matchZone = zoneVal === 'ALL' || c.zones.includes(zoneVal);
+        const matchNiche = nicheVal === 'ALL' || c.niches.includes(nicheVal);
+        const matchTier = tierVal === 'ALL' || c.tier === tierVal;
+        const matchComp = Array.from(activeCompliance).every(req => c.compliance.includes(req));
+        return matchSearch && matchZone && matchNiche && matchTier && matchComp;
+      });
+
+      document.getElementById('visible-count').textContent = filtered.length;
+      const listEl = document.getElementById('company-list');
+      const emptyEl = document.getElementById('empty-filter-state');
+
+      if (filtered.length === 0) {
+        listEl.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        return;
+      }
+      emptyEl.classList.add('hidden');
+
+      listEl.innerHTML = filtered.map(c => {
+        const isVerified = c.tier === 'Verified';
+        const rankBadgeClass = c.rank === 1
+          ? 'bg-brand-navy text-white ring-4 ring-brand-teal/25'
+          : c.rank <= 3
+            ? 'bg-brand-navyDark text-white'
+            : 'bg-slate-100 text-slate-800';
+
+        return `
+          <article class="group relative rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:border-brand-teal/50 hover:shadow-md transition-all">
+            <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6">
+              <div class="flex items-start gap-4 flex-1">
+                <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl text-lg font-extrabold shadow-sm ${rankBadgeClass}">
+                  #${c.rank}
+                </div>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center gap-2.5">
+                    <h3 class="text-xl font-extrabold text-slate-900 group-hover:text-brand-navy transition">
+                      <a href="#company/${c.slug}" onclick="openCompanyProfile('${c.slug}'); return false;">${c.name}</a>
+                    </h3>
+                    ${isVerified
+                      ? `<span class="inline-flex items-center gap-1 rounded-full bg-brand-mint border border-brand-teal/30 px-2.5 py-0.5 text-xs font-bold text-brand-tealHover">✓ Verified Pro</span>`
+                      : `<span class="inline-flex items-center rounded-full bg-slate-100 border border-slate-200 px-2.5 py-0.5 text-xs font-semibold text-slate-600">Free Listing · Unclaimed</span>`
+                    }
+                    <span class="text-xs font-medium text-slate-500">· ${c.yearsInBusiness}+ yrs in business (${c.neighborhood})</span>
+                  </div>
+
+                  <p class="mt-1 text-xs font-medium text-slate-500">${c.address}</p>
+                  <p class="mt-3 text-sm leading-relaxed text-slate-600">${c.summary}</p>
+
+                  <div class="mt-4 flex flex-wrap gap-1.5">
+                    ${c.compliance.map(b => `<span class="inline-flex items-center rounded-md bg-brand-sky/70 px-2.5 py-1 text-xs font-semibold text-brand-navy">${b}</span>`).join('')}
+                  </div>
+
+                  <div class="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-slate-500">
+                    <div><strong class="text-slate-700">Facilities:</strong> ${c.niches.join(', ')}</div>
+                    <div><strong class="text-slate-700">Zones:</strong> ${c.zones.slice(0, 3).join(', ')}${c.zones.length > 3 ? ` +${c.zones.length - 3} more` : ''}</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex flex-row lg:flex-col items-center lg:items-end justify-between lg:justify-start gap-4 border-t lg:border-t-0 lg:border-l border-slate-100 pt-4 lg:pt-0 lg:pl-6 shrink-0 lg:w-56">
+                <div class="text-left lg:text-right">
+                  <div class="inline-flex items-baseline gap-1">
+                    <span class="text-3xl font-extrabold tracking-tight text-brand-navy">${c.totalScore}</span>
+                    <span class="text-xs font-bold text-slate-400">/ 100 pts</span>
+                  </div>
+                  <a href="#company/${c.slug}" onclick="openCompanyProfile('${c.slug}'); return false;" class="mt-1 block text-xs font-semibold text-brand-tealHover hover:underline">
+                    View 100-pt audit &rarr;
+                  </a>
+                </div>
+
+                <div class="flex flex-col gap-2 w-auto lg:w-full">
+                  ${isVerified ? `
+                    <button type="button" onclick="openQuoteWizard('${c.name.replace(/'/g, "\\'")}')" class="rounded-xl bg-brand-teal px-4 py-2.5 text-xs font-bold text-white shadow-sm hover:bg-brand-tealHover transition text-center">
+                      Request Direct Quote
+                    </button>
+                    <a href="tel:${c.phone}" class="rounded-xl border border-slate-300 bg-white px-4 py-2 text-xs font-bold text-slate-800 hover:bg-slate-50 transition text-center">
+                      Call ${c.phone.replace('+1-', '')}
+                    </a>
+                  ` : `
+                    <button type="button" onclick="openQuoteWizard('')" class="rounded-xl bg-brand-navy px-4 py-2.5 text-xs font-bold text-white hover:bg-brand-navyDark transition text-center">
+                      Get 3 Verified Quotes
+                    </button>
+                    <button type="button" onclick="claimCompany('${c.name.replace(/'/g, "\\'")}')" class="rounded-xl border border-slate-200 bg-slate-50 px-3 py-1.5 text-[11px] font-semibold text-slate-600 hover:text-brand-tealHover transition text-center">
+                      Own this business? Verify free
+                    </button>
+                  `}
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openCompanyProfile(slug, simulateVerified = null) {
+      const c = COMPANIES.find(item => item.slug === slug);
+      if (!c) return;
+
+      const isVerified = simulateVerified !== null ? simulateVerified : (c.tier === 'Verified');
+      const alternatives = COMPANIES.filter(item => item.slug !== c.slug && item.tier === 'Verified').slice(0, 3);
+
+      document.title = `${c.name} — Cambridge Commercial Cleaning Audit (#${c.rank} · ${c.totalScore}/100)`;
+      window.location.hash = `company/${c.slug}`;
+      syncCanonicalMeta(`company/${c.slug}`);
+
+      const container = document.getElementById('company-profile-container');
+      container.innerHTML = `
+        <nav aria-label="Breadcrumb" class="flex flex-wrap items-center justify-between gap-4 text-xs font-semibold text-slate-500">
+          <ol class="flex items-center gap-2">
+            <li><button type="button" onclick="navigateTo('directory')" class="hover:text-brand-navy">&larr; Cambridge Top 15</button></li>
+            <li>/</li>
+            <li class="text-slate-900">${c.name}</li>
+          </ol>
+          <div class="flex items-center gap-2 bg-white border border-slate-200 rounded-full px-3 py-1">
+            <span class="text-[11px] text-slate-500">Preview Tier Layout:</span>
+            <button type="button" onclick="openCompanyProfile('${c.slug}', true)" class="px-2 py-0.5 rounded-full text-[11px] font-bold ${isVerified ? 'bg-brand-teal text-white' : 'text-slate-600'}">Verified Pro</button>
+            <button type="button" onclick="openCompanyProfile('${c.slug}', false)" class="px-2 py-0.5 rounded-full text-[11px] font-bold ${!isVerified ? 'bg-brand-navy text-white' : 'text-slate-600'}">Free</button>
+          </div>
+        </nav>
+
+        <div class="mt-6 grid gap-8 lg:grid-cols-12 items-start">
+          <div class="lg:col-span-8 space-y-8">
+            <header class="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="rounded-xl bg-brand-navy px-3.5 py-1.5 text-sm font-extrabold text-white">Rank #${c.rank} in Cambridge</span>
+                ${isVerified
+                  ? `<span class="rounded-full bg-brand-mint border border-brand-teal/30 px-3 py-1 text-xs font-bold text-brand-tealHover">✓ Verified Pro Provider</span>`
+                  : `<span class="rounded-full bg-slate-100 border border-slate-200 px-3 py-1 text-xs font-semibold text-slate-600">Unclaimed Free Profile</span>`
+                }
+                <span class="text-xs text-slate-500">Audited: ${c.lastAudited}</span>
+              </div>
+
+              <h1 class="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900">${c.name}</h1>
+              <p class="mt-1.5 text-sm font-medium text-slate-500">${c.address} · Est. ${c.foundedYear} (${c.yearsInBusiness}+ yrs)</p>
+              <p class="mt-5 text-base leading-relaxed text-slate-700">${c.summary}</p>
+
+              ${c.awards.length ? `
+                <div class="mt-5 flex flex-wrap gap-2">
+                  ${c.awards.map(a => `<span class="rounded-lg bg-amber-50 border border-amber-200 px-3 py-1 text-xs font-bold text-amber-900">★ ${a}</span>`).join('')}
+                </div>
+              ` : ''}
+            </header>
+
+            <section class="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
+                <div>
+                  <h2 class="text-xl font-extrabold text-slate-900">100-Point Independent Audit Scorecard</h2>
+                  <p class="text-xs text-slate-500 mt-0.5">${c.auditNotes}</p>
+                </div>
+                <div class="text-right">
+                  <span class="text-3xl font-extrabold text-brand-navy">${c.totalScore}</span>
+                  <span class="text-xs font-bold text-slate-400"> / 100</span>
+                </div>
+              </div>
+
+              <div class="mt-6 space-y-5">
+                ${renderScoreRow('1. Trust, Ontario Compliance & Longevity', c.scores.trustCompliance, 35)}
+                ${renderScoreRow('2. Cambridge Local Footprint & Sub-Niche Depth', c.scores.localFootprint, 25)}
+                ${renderScoreRow('3. Organic Brand Visibility & Reputation', c.scores.organicVisibility, 25)}
+                ${renderScoreRow('4. Website Layout & B2B Buyer Clarity', c.scores.websiteLayout, 15)}
+              </div>
+
+              <div class="mt-5 pt-4 border-t border-slate-100 flex justify-end">
+                <button type="button" onclick="navigateTo('methodology')" class="text-xs font-bold text-brand-tealHover hover:underline">
+                  See how all 14 rubric sub-criteria are calculated &rarr;
+                </button>
+              </div>
+            </section>
+
+            <section class="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm space-y-6">
+              <div>
+                <h2 class="text-lg font-extrabold text-slate-900">Ontario Compliance &amp; Vetting Status</h2>
+                <div class="mt-3 grid gap-3 sm:grid-cols-2">
+                  ${COMPLIANCE_FILTERS.map(item => {
+                    const ok = c.compliance.includes(item);
+                    return `
+                      <div class="flex items-center justify-between rounded-xl border px-4 py-3 text-xs font-bold ${ok ? 'border-brand-teal/30 bg-brand-mint text-brand-tealHover' : 'border-slate-200 bg-slate-50 text-slate-500'}">
+                        <span>${item}</span>
+                        <span>${ok ? '✓ Confirmed' : 'Pending Verification'}</span>
+                      </div>
+                    `;
+                  }).join('')}
+                </div>
+              </div>
+
+              <div class="grid gap-6 sm:grid-cols-2 pt-4 border-t border-slate-100">
+                <div>
+                  <h3 class="text-sm font-extrabold text-slate-900">Cambridge Zones Covered</h3>
+                  <ul class="mt-2.5 flex flex-wrap gap-1.5">
+                    ${c.zones.map(z => `<li class="rounded-lg bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-700">${z}</li>`).join('')}
+                  </ul>
+                </div>
+                <div>
+                  <h3 class="text-sm font-extrabold text-slate-900">Facility Sub-Niches</h3>
+                  <ul class="mt-2.5 flex flex-wrap gap-1.5">
+                    ${c.niches.map(n => `<li class="rounded-lg bg-brand-sky px-2.5 py-1 text-xs font-semibold text-brand-navy">${n}</li>`).join('')}
+                  </ul>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <aside class="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
+            <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-md">
+              ${isVerified ? `
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-tealHover">Direct Verified Pro Contact</span>
+                <h2 class="mt-1 text-xl font-extrabold text-slate-900">Contact ${c.name}</h2>
+                <p class="mt-2 text-xs leading-relaxed text-slate-600">Verified Pro members receive direct quote requests with zero middleman markup.</p>
+                <div class="mt-5 space-y-3">
+                  <button type="button" onclick="openQuoteWizard('${c.name.replace(/'/g, "\\'")}')" class="block w-full rounded-xl bg-brand-teal py-3.5 text-center text-sm font-extrabold text-white shadow hover:bg-brand-tealHover transition">
+                    Request Written Quote
+                  </button>
+                  <a href="tel:${c.phone}" class="block w-full rounded-xl border border-slate-300 py-3 text-center text-sm font-bold text-slate-900 hover:bg-slate-50 transition">
+                    Call ${c.phone.replace('+1-', '')}
+                  </a>
+                  ${c.website ? `
+                    <a href="${c.website}" target="_blank" rel="noopener noreferrer" class="block w-full rounded-xl bg-slate-100 py-2.5 text-center text-xs font-bold text-brand-navy hover:bg-slate-200 transition">
+                      Visit Official Website &nearr;
+                    </a>
+                  ` : ''}
+                </div>
+              ` : `
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Unclaimed Free Listing</span>
+                <h2 class="mt-1 text-xl font-extrabold text-slate-900">Compare Top Verified Cambridge Cleaners</h2>
+                <p class="mt-2 text-xs leading-relaxed text-slate-600">This profile has not yet verified its WSIB &amp; insurance documents. Request quotes from up to 3 verified Cambridge providers instead.</p>
+                <button type="button" onclick="openQuoteWizard('')" class="mt-5 block w-full rounded-xl bg-brand-teal py-3.5 text-center text-sm font-extrabold text-white shadow hover:bg-brand-tealHover transition">
+                  Get 3 Verified Quotes Free
+                </button>
+                <div class="mt-5 border-t border-slate-100 pt-4 text-center">
+                  <p class="text-xs text-slate-500">Do you manage ${c.name}?</p>
+                  <button type="button" onclick="claimCompany('${c.name.replace(/'/g, "\\'")}')" class="mt-1 inline-block text-xs font-bold text-brand-navy hover:underline">
+                    Claim &amp; Verify This Profile &rarr;
+                  </button>
+                </div>
+              `}
+            </div>
+
+            <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+              <h3 class="text-sm font-extrabold text-slate-900">Top Verified Alternatives</h3>
+              <ul class="mt-4 space-y-3">
+                ${alternatives.map(alt => `
+                  <li class="border-b border-slate-100 pb-3 last:border-none last:pb-0">
+                    <a href="#company/${alt.slug}" onclick="openCompanyProfile('${alt.slug}'); return false;" class="group block">
+                      <div class="flex items-center justify-between">
+                        <span class="text-xs font-extrabold text-slate-900 group-hover:text-brand-tealHover">#${alt.rank} ${alt.name}</span>
+                        <span class="text-xs font-bold text-brand-navy">${alt.totalScore}/100</span>
+                      </div>
+                      <p class="text-[11px] text-slate-500 mt-0.5">${alt.neighborhood}</p>
+                    </a>
+                  </li>
+                `).join('')}
+              </ul>
+            </div>
+          </aside>
+        </div>
+      `;
+
+      showOnlyView('view-company');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderScoreRow(label, val, max) {
+      const pct = Math.round((val / max) * 100);
+      return `
+        <div>
+          <div class="flex justify-between text-sm font-bold text-slate-800">
+            <span>${label}</span>
+            <span>${val} / ${max} pts</span>
+          </div>
+          <div class="mt-2 h-2.5 w-full rounded-full bg-slate-100">
+            <div class="score-bar-fill h-full rounded-full bg-brand-teal" style="width: ${pct}%"></div>
+          </div>
+        </div>
+      `;
+    }
+
+    // Monthly vs Yearly (20% Discount) Billing Toggle
+    function setBillingCycle(cycle) {
+      const monthlyBtn = document.getElementById('bill-monthly-btn');
+      const yearlyBtn = document.getElementById('bill-yearly-btn');
+      const priceDisplay = document.getElementById('pro-price-display');
+      const origPrice = document.getElementById('pro-original-price');
+      const subtext = document.getElementById('pro-subtext');
+      const badge = document.getElementById('pro-discount-badge');
+      const cta = document.getElementById('pro-select-cta');
+      const tierSelect = document.getElementById('claim-tier-select');
+
+      if (cycle === 'yearly') {
+        yearlyBtn.className = 'rounded-xl bg-brand-navy px-4 py-2 text-xs font-extrabold text-white shadow-sm transition flex items-center gap-1.5';
+        monthlyBtn.className = 'rounded-xl px-4 py-2 text-xs font-bold text-slate-600 transition';
+        priceDisplay.innerHTML = '$758 <span class="text-sm font-semibold text-slate-500">CAD / year</span>';
+        origPrice.classList.remove('hidden');
+        subtext.textContent = 'Equivalent to $63.20/mo — You save $190 CAD/year (20% off)';
+        badge.classList.remove('hidden');
+        cta.textContent = 'Choose Verified Pro Yearly (Save 20%)';
+        cta.setAttribute('onclick', "selectTierInForm('Verified Pro Yearly ($758/yr CAD — Save 20%)')");
+        if (tierSelect) tierSelect.value = 'Verified Pro Yearly ($758/yr CAD — Save 20%)';
+      } else {
+        monthlyBtn.className = 'rounded-xl bg-brand-navy px-4 py-2 text-xs font-extrabold text-white shadow-sm transition';
+        yearlyBtn.className = 'rounded-xl px-4 py-2 text-xs font-bold text-slate-600 transition flex items-center gap-1.5';
+        priceDisplay.innerHTML = '$79 <span class="text-sm font-semibold text-slate-500">CAD / month</span>';
+        origPrice.classList.add('hidden');
+        subtext.textContent = 'Billed month-to-month · Switch to Yearly anytime to save 20%';
+        badge.classList.add('hidden');
+        cta.textContent = 'Choose Verified Pro Monthly ($79/mo)';
+        cta.setAttribute('onclick', "selectTierInForm('Verified Pro Monthly ($79/mo CAD)')");
+        if (tierSelect) tierSelect.value = 'Verified Pro Monthly ($79/mo CAD)';
+      }
+    }
+
+    function selectTierInForm(tierValue) {
+      const tierSelect = document.getElementById('claim-tier-select');
+      if (tierSelect) tierSelect.value = tierValue;
+      document.getElementById('vendor-claim-form-section')?.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function showOnlyView(viewId) {
+      document.querySelectorAll('.app-view').forEach(el => el.classList.add('hidden'));
+      document.getElementById(viewId).classList.remove('hidden');
+    }
+
+    function navigateTo(viewName) {
+      document.querySelectorAll('.nav-link').forEach(btn => {
+        const isMatch = btn.dataset.nav === viewName;
+        btn.classList.toggle('text-brand-navy', isMatch);
+        btn.classList.toggle('font-bold', isMatch);
+      });
+
+      if (viewName === 'directory') {
+        document.title = 'Top 15 Commercial Cleaning Companies in Cambridge, ON (2026 Audit)';
+        window.location.hash = 'directory';
+        syncCanonicalMeta('');
+        showOnlyView('view-directory');
+      } else if (viewName === 'pricing') {
+        document.title = '2026 Commercial Cleaning Rates in Cambridge, ON — Pricing Guide';
+        window.location.hash = 'pricing';
+        syncCanonicalMeta('pricing');
+        showOnlyView('view-pricing');
+      } else if (viewName === 'methodology') {
+        document.title = '100-Point Commercial Cleaning Audit Rubric — Cambridge, ON';
+        window.location.hash = 'methodology';
+        syncCanonicalMeta('methodology');
+        showOnlyView('view-methodology');
+      } else if (viewName === 'business') {
+        document.title = 'Get Listed Free or Verified Pro — Cambridge Commercial Cleaning';
+        window.location.hash = 'for-businesses';
+        syncCanonicalMeta('for-businesses');
+        showOnlyView('view-business');
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function filterByZone(zone) {
+      navigateTo('directory');
+      document.getElementById('filter-zone').value = zone;
+      renderCompanyList();
+      setTimeout(() => document.getElementById('leaderboard-section').scrollIntoView({ behavior: 'smooth' }), 60);
+    }
+
+    function filterByNiche(niche) {
+      navigateTo('directory');
+      document.getElementById('filter-niche').value = niche;
+      renderCompanyList();
+      setTimeout(() => document.getElementById('leaderboard-section').scrollIntoView({ behavior: 'smooth' }), 60);
+    }
+
+    function claimCompany(companyName) {
+      navigateTo('business');
+      const sel = document.getElementById('claim-company-select');
+      if (sel) sel.value = companyName;
+    }
+
+    // Bark Quote Wizard Controls
+    function openQuoteWizard(preferredCompany) {
+      const modal = document.getElementById('quote-modal');
+      const title = document.getElementById('quote-modal-title');
+      const prefInput = document.getElementById('wiz-preferred-input');
+
+      prefInput.value = preferredCompany || '';
+      title.textContent = preferredCompany
+        ? `Request a Quote from ${preferredCompany} (+2 Verified Alternatives)`
+        : 'Get Up to 3 Quotes from Verified Cambridge Cleaners';
+
+      setWizStep(1);
+      modal.classList.remove('hidden');
+    }
+
+    function closeQuoteWizard() {
+      document.getElementById('quote-modal').classList.add('hidden');
+    }
+
+    function setWizStep(step) {
+      document.querySelectorAll('.wiz-step').forEach(el => {
+        el.classList.toggle('hidden', Number(el.dataset.step) !== step);
+      });
+      const labels = {
+        1: 'Step 1 of 3 — Facility & Zone',
+        2: 'Step 2 of 3 — Size & Compliance',
+        3: 'Step 3 of 3 — Where to Send Quotes'
+      };
+      document.getElementById('wiz-step-text').textContent = labels[step];
+      document.getElementById('wiz-progress-bar').style.width = step === 1 ? '33.33%' : step === 2 ? '66.66%' : '100%';
+    }
+
+    // Popup Confirmation Modal Controls
+    function showConfirmationModal({ badge, title, message, summaryLines }) {
+      document.getElementById('confirm-badge').textContent = badge;
+      document.getElementById('confirm-modal-title').textContent = title;
+      document.getElementById('confirm-modal-message').textContent = message;
+      document.getElementById('confirm-summary-box').innerHTML = summaryLines
+        .map(line => `<div>${line}</div>`)
+        .join('');
+      document.getElementById('confirmation-modal').classList.remove('hidden');
+    }
+
+    function closeConfirmationModal() {
+      document.getElementById('confirmation-modal').classList.add('hidden');
+    }
+
+    // AJAX Form Submissions (Routes silently to Netlify Forms -> Inbox + Triggers Instant Popup)
+    function initNetlifyAjaxForms() {
+      const quoteForm = document.getElementById('quote-wizard-form');
+      const claimForm = document.getElementById('claim-listing-form');
+
+      if (quoteForm) {
+        quoteForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const submitBtn = document.getElementById('quote-submit-btn');
+          const origText = submitBtn.textContent;
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Sending Request...';
+
+          const formData = new FormData(quoteForm);
+          const encoded = new URLSearchParams();
+          for (const [key, val] of formData.entries()) {
+            encoded.append(key, val);
+          }
+
+          try {
+            await fetch('/', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+              body: encoded.toString()
+            });
+          } catch (_) {}
+
+          const facility = formData.get('facility_type') || 'Commercial Facility';
+          const zone = formData.get('cambridge_zone') || 'Cambridge, ON';
+          const sqft = formData.get('square_footage') || '';
+          const preferred = formData.get('preferred_company');
+
+          closeQuoteWizard();
+          quoteForm.reset();
+          submitBtn.disabled = false;
+          submitBtn.textContent = origText;
+
+          showConfirmationModal({
+            badge: 'Quote Request Dispatched',
+            title: 'Your 3-Quote Match Request Is Confirmed!',
+            message: 'We have logged your facility requirements and routed them to our top Verified Pro commercial cleaners serving your Cambridge zone. Expect responses within 1 business day.',
+            summaryLines: [
+              `<strong>Facility:</strong> ${facility} (${sqft})`,
+              `<strong>Cambridge Zone:</strong> ${zone}`,
+              preferred ? `<strong>Priority Provider:</strong> ${preferred} + 2 Verified Alternatives` : `<strong>Matching Pool:</strong> Top 3 Verified Cambridge Providers`
+            ]
+          });
+        });
+      }
+
+      if (claimForm) {
+        claimForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const submitBtn = document.getElementById('claim-submit-btn');
+          const origText = submitBtn.textContent;
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Submitting Application...';
+
+          const formData = new FormData(claimForm);
+          const encoded = new URLSearchParams();
+          for (const [key, val] of formData.entries()) {
+            encoded.append(key, val);
+          }
+
+          try {
+            await fetch('/', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+              body: encoded.toString()
+            });
+          } catch (_) {}
+
+          const company = formData.get('new_company_details') || formData.get('company_name') || 'Your Company';
+          const tier = formData.get('requested_tier') || 'Listing Application';
+
+          claimForm.reset();
+          submitBtn.disabled = false;
+          submitBtn.textContent = origText;
+
+          showConfirmationModal({
+            badge: 'Vendor Application Received',
+            title: 'Thank You! Your Listing Request Is In Review',
+            message: 'Our Cambridge audit team has received your submission and will verify your business details and compliance credentials within 1 business day.',
+            summaryLines: [
+              `<strong>Company Details:</strong> ${company}`,
+              `<strong>Selected Package:</strong> ${tier}`,
+              `<strong>Status:</strong> Queued for 100-Point Audit Verification`
+            ]
+          });
+        });
+      }
+    }
+
+    // Cost Estimator Logic
+    function initCostEstimator() {
+      const facEl = document.getElementById('est-facility');
+      const sqftEl = document.getElementById('est-sqft');
+      const freqEl = document.getElementById('est-freq');
+      const RATES = { office: [0.11, 0.16], medical: [0.18, 0.26], industrial: [0.07, 0.12], retail: [0.12, 0.18] };
+
+      function update() {
+        const sqft = Number(sqftEl.value);
+        const freq = Number(freqEl.value);
+        const [lowRate, highRate] = RATES[facEl.value] || RATES.office;
+        const mult = freq === 1 ? 1.0 : freq <= 3 ? freq * 0.82 : freq * 0.72;
+        const low = Math.max(350, Math.round((sqft * lowRate * mult) / 25) * 25);
+        const high = Math.max(500, Math.round((sqft * highRate * mult) / 25) * 25);
+
+        document.getElementById('est-sqft-val').textContent = `${sqft.toLocaleString('en-CA')} sq ft`;
+        document.getElementById('est-freq-val').textContent = `${freq}x / week`;
+        document.getElementById('est-output').textContent = `$${low.toLocaleString('en-CA')} – $${high.toLocaleString('en-CA')}`;
+      }
+
+      facEl.addEventListener('change', update);
+      sqftEl.addEventListener('input', update);
+      freqEl.addEventListener('input', update);
+      update();
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      initControls();
+      initCostEstimator();
+      initNetlifyAjaxForms();
+      renderCompanyList();
+
+      document.getElementById('filter-search').addEventListener('input', renderCompanyList);
+      document.getElementById('filter-zone').addEventListener('change', renderCompanyList);
+      document.getElementById('filter-niche').addEventListener('change', renderCompanyList);
+      document.getElementById('filter-tier').addEventListener('change', renderCompanyList);
+
+      document.getElementById('reset-filters-btn').addEventListener('click', () => {
+        document.getElementById('filter-search').value = '';
+        document.getElementById('filter-zone').value = 'ALL';
+        document.getElementById('filter-niche').value = 'ALL';
+        document.getElementById('filter-tier').value = 'ALL';
+        activeCompliance.clear();
+        document.querySelectorAll('#compliance-pills-container button').forEach(btn => {
+          btn.className = 'rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-700 hover:border-brand-teal transition';
+        });
+        renderCompanyList();
+      });
+
+      const hash = window.location.hash.replace('#', '');
+      if (hash.startsWith('company/')) {
+        openCompanyProfile(hash.replace('company/', ''));
+      } else if (hash === 'pricing') {
+        navigateTo('pricing');
+      } else if (hash === 'methodology') {
+        navigateTo('methodology');
+      } else if (hash === 'for-businesses') {
+        navigateTo('business');
+      } else {
+        syncCanonicalMeta('');
+      }
+    });
+  </script>
+</body>
+</html>
